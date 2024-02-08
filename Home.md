@@ -9,10 +9,20 @@
 
 <b><code>COPY</code> [EXAMPLE IMAGES](https://github.com/Amorano/Jovimetrix-examples/blob/master/node) <code>INTO COMFYUI TO LOAD SHOWN WORKFLOW</code></b>
 
-<details>
-  <summary><b>CREATE</b></summary>
-  <ul>
-    <li>Constant color node for when you need a block of color</li>
+## CREATE
+
+### CONSTANT
+
+<h4>Set a single RGB value. Useful for masks, overlays and general filtering</h4>
+
+![🟪 CONSTANT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/create/constant/node_create-constant.png "When you need a block of color")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 25%;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/create/constant/node_create-constant-simple.png"
+  alt="constant color node for when you need a block of color">
+</img>
+
+
     <li>Nodes that generate images and masks in various polygonal shapes
       <ul>
         <li>🟢 Ellipse & Circle </li>
@@ -31,20 +41,12 @@
 
 NODE | OVERVIEW | COMFY UI
 ---|---|---
-🟪 CONSTANT|Set a single RGB value. Useful for masks, overlays and general filtering|![🟪 CONSTANT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/create/constant/node_create-constant.png "constant color node for when you need a block of color")
 ✨ SHAPE GENERATOR|Generate polyhedra for masking or texture work|![✨ SHAPE GENERATOR](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/create/shape_generator/node_create-shape_generator.png "Generate images and masks in various polygonal shapes")
 🔆 PER PIXEL SHADER|Per Pixel user function for each R, G, B channel|![🔆 PER PIXEL SHADER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/create/pixel_shader/node_create-pixel.png "Per Pixel shader")
 🍩 GLSL|GLSL Shader support NOT YET|![🍩 GLSL](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/create/glsl/node_create-glsl.png "GLSL Shader support NOT YET")
   </ul>
   <ul>
-    <details>
-      <summary><b>🟪 CONSTANT EXAMPLES</b></summary>
-      <img
-        style="display: block; margin-left: auto; margin-right: auto; width: 100%;"
-        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/create/constant/node_create-constant-simple.png"
-        alt="constant color node for when you need a block of color">
-      </img>
-    </details>
+
     <details>
       <summary><b>✨ SHAPE GENERATOR EXAMPLES</b></summary>
       <img
@@ -360,7 +362,7 @@ NODE | OVERVIEW | COMFY UI
       <summary><b>🎞️ STREAM WRITER EXAMPLES</b></summary>
       <img
         style="display: block; margin-left: auto; margin-right: auto; width: 100%;"
-        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/stream_writer/node_device-stream_writer-simple.png"
+        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/stream_writer/node_stream_writer-simple.png"
         alt="Write to a local server port">
       </img>
     </details>
@@ -368,7 +370,7 @@ NODE | OVERVIEW | COMFY UI
       <summary><b>🎹 MIDI PORT EXAMPLES</b></summary>
       <img
         style="display: block; margin-left: auto; margin-right: auto; width: 100%;"
-        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/midi_reader/node_device-midi_reader-simple.png"
+        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/midi_reader/node_midi_reader-simple.png"
         alt="Read from a midi device">
       </img>
     </details>
@@ -392,7 +394,7 @@ NODE | OVERVIEW | COMFY UI
       <summary><b>🎶 GRAPH AUDIO EXAMPLES</b></summary>
       <img
         style="display: block; margin-left: auto; margin-right: auto; width: 100%;"
-        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/audio/graph_wave/node_audio-graph_wave-simple.png" alt="Export an audio file as a linear waveform along with the linear wave data">
+        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/audio/graph_wave/node_graph_wave-simple.png" alt="Export an audio file as a linear waveform along with the linear wave data">
       </img>
     </details>
   </ul>
@@ -414,14 +416,14 @@ NODE | OVERVIEW | COMFY UI
       <summary><b>⚙️ OPTIONS EXAMPLES</b></summary>
       <img
         style="display: block; margin-left: auto; margin-right: auto; width: 100%;"
-        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options-simple.png" alt="Change Jovimetrix Global Options">
+        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_options-simple.png" alt="Change Jovimetrix Global Options">
       </img>
     </details>
     <details>
       <summary><b>⚙️ OPTIONS EXAMPLES</b></summary>
       <img
         style="display: block; margin-left: auto; margin-right: auto; width: 100%;"
-        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options-simple.png" alt="Change Jovimetrix Global Options">
+        src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_options-simple.png" alt="Change Jovimetrix Global Options">
       </img>
     </details>
   </ul>
