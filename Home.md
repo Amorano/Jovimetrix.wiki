@@ -286,18 +286,25 @@ Broadcast ComfyUI Node outputs to custom web server endpoint
 
 ## AUDIO
 
-### 🎶 GRAPH AUDIO
+### 🎶 GRAPH WAVE
 Export an audio file as a linear waveform along with the linear wave data
 
-![🎶 GRAPH AUDIO](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/audio/graph_wave/node_audio-graph_wave.png "Export an audio file as a linear waveform along with the linear wave data")
+![🎶 GRAPH WAVE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_graph_wave.png "Export an audio file as a linear waveform along with the linear wave data")
 
 ## UTILITY
 
-
-### ⚙️ OPTIONS
+### ⚙️ QUEUE
 Change Jovimetrix Global Options
-![⚙️ OPTIONS](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options.png "Change Jovimetrix Global Options")
+![⚙️ QUEUE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options.png "Change Jovimetrix Global Options")
 
-### ⚙️ OPTIONS
+### ⚙️ AKASHIC
 Change Jovimetrix Global Options
-![⚙️ OPTIONS](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options.png "Change Jovimetrix Global Options")
+![⚙️ AKASHIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options.png "Change Jovimetrix Global Options")
+
+### ⚙️ VALUE GRAPH
+Change Jovimetrix Global Options
+![⚙️ VALUE GRAPH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options.png "Change Jovimetrix Global Options")
+
+### ⚙️ RE-ROUTE
+Change Jovimetrix Global Options
+![⚙️ RE-ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/util/options/node_util-options.png "Change Jovimetrix Global Options")
