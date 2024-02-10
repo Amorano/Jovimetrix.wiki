@@ -41,6 +41,8 @@ GLSL Shader support
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_glsl-simple.png" 
   alt="GLSL Shader support" />
 
+## ADJUST
+
 ### 🕸️ ADJUST
 
 Blur, Sharpen and Emboss an input
@@ -72,6 +74,7 @@ Clip an input based on a mid point value
 
 ### 🌱 TRANSFORM
 Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the edges
+
 ![🌱 TRANSFORM](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_transform.png "Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the edges")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
@@ -80,14 +83,16 @@ Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the 
 
 ### ⚗️ BLEND
 Compose 2 inputs together with optional alpha mask along a linear blend
+
 ![⚗️ BLEND](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_blend.png "Compose 2 inputs together an alpha mask and linear blend scalar")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_blend.png" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_blend-simple.png" 
   alt="Compose 2 inputs together an alpha mask and linear blend scalar" \>
 
 ### 💔 PIXEL SPLIT
 Splits pixel blocks into it's constituent R, G and B channels
+
 ![💔 PIXEL SPLIT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_pixel_split.png "Splits pixel blocks into it's constituent R, G and B channels")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
@@ -96,6 +101,7 @@ Splits pixel blocks into it's constituent R, G and B channels
 
 ### 🫱🏿‍🫲🏼 Pixel Merge
 Combines multiple inputs into a single block of pixels
+
 ![🫱🏿‍🫲🏼 Pixel Merge](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_pixel_merge.png "Combines multiple inputs into a single block of pixels")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
@@ -104,19 +110,26 @@ Combines multiple inputs into a single block of pixels
 
 ### ➕ MERGE
 Combine two inputs into a new image, side by side, top-down or in a grid
-![➕ MERGE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/comp/merge/node_comp-merge.png "Combine two inputs into a new image, side by side, top-down or in a grid")
+
+![➕ MERGE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_merge.png "Combine two inputs into a new image, side by side, top-down or in a grid")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_merge-simple.png" 
   alt="Combine two inputs into a new image, side by side, top-down or in a grid" \>
 
-### ✂️ CROP|Clip away sections of an image and back-fill the matte|![✂️ CROP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/comp/crop/node_comp-crop.png "Clip away sections of an image and back-fill the matte")
+### ✂️ CROP
+Clip away sections of an image and back-fill the matte
+
+![✂️ CROP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/comp/crop/node_comp-crop.png "Clip away sections of an image and back-fill the matte")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_crop-simple.png" 
   alt="Clip away sections of an image and backfill the matte" \>
 
-🛞 COLOR THEORY|Generate Complimentary, Triadic and Tetradic color sets|![🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+### 🛞 COLOR THEORY
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
@@ -124,32 +137,42 @@ Combine two inputs into a new image, side by side, top-down or in a grid
 
 ## ANIMATE
 
+
 ### 🕛 TICK
-Periodic pulse exporting normalized, delta since last pulse and count.
-![🕛 TICK](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/anim/tick/node_anim-tick.png "Periodic pulse exporting normalized, delta since last pulse and count")
+Periodic pulse exporting normalized, delta since last pulse and count
+
+![🕛 TICK](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_tick.png "Periodic pulse exporting normalized, delta since last pulse and count")
 
 ### 🌊 WAVE GENERATOR
 Periodic and Non-Periodic Sinosodials
-![🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/anim/wave_generator/node_anim-wave_generator.png "Periodic and Non-Periodic Sinosodials")
+
+![🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_wave_generator.png "Periodic and Non-Periodic Sinosodials")
 
 ## FLOW
+Control the way ComfyUI routes and uses nodes when caluclating
+
 
 ### ✋ DELAY
 Pause or hold outputs
-![✋ ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/flow/delay/delay_flow-route.png "Pause or hold outputs")
+
+![✋ ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_delay.png "Pause or hold outputs")
 
 ### 🕵🏽 COMPARISON
 A=B, A!=B, A&gt;B, A>=B, A&lt;B, A<=B
-![🕵🏽 COMPARISON](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/flow/comparison/node_flow-comparison.png "A=B, A!=B, A&gt;B, A>=B, A&lt;B, A<=B")
+
+![🕵🏽 COMPARISON](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_comparison.png "A=B, A!=B, A&gt;B, A>=B, A&lt;B, A<=B")
 
 ### 🔀 IF-THEN-ELSE
 IF A THEN B ELSE C
+
 ![🔀 IF-THEN-ELSE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/flow/if-then-else/node_flow-if-then-else.png "IF A THEN B ELSE C")
 
 ## DEVICE
+Load images from system cameras, monitors and URL resources.
 
 ### 📺 STREAM READER
 Connect system media directly into ComfyUI workflows
+
 ![📺 STREAM READER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/stream_reader/node_device-stream_reader.png "Connect system media directly into ComfyUI workflows")
 
 <img style="display: block; margin-left: auto; margin-right: auto; width: 100%;"
