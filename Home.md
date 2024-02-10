@@ -72,6 +72,8 @@ Clip an input based on a mid point value
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_adjust-threshold-simple.png"
   alt="Clip an input based on a mid point value" />
 
+## COMPOSE
+
 ### 🌱 TRANSFORM
 Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the edges
 
@@ -99,7 +101,7 @@ Splits pixel blocks into it's constituent R, G and B channels
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_pixel_split-simple.png" 
   alt="Splits pixel blocks into it's constituent R, G and B channels" \>
 
-### 🫱🏿‍🫲🏼 Pixel Merge
+### 🫱🏿‍🫲🏼 PIXEL MERGE
 Combines multiple inputs into a single block of pixels
 
 ![🫱🏿‍🫲🏼 Pixel Merge](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_pixel_merge.png "Combines multiple inputs into a single block of pixels")
