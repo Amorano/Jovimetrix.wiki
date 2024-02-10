@@ -137,8 +137,76 @@ Generate Complimentary, Triadic and Tetradic color sets
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
   alt="Generate Complimentary, Triadic and Tetradic color sets" \>
 
-## ANIMATE
+## IMAGE
+Image manipulation
 
+### 🛞 EXPORT
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 EXPORT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
+  alt="Generate Complimentary, Triadic and Tetradic color sets" \>
+
+### 🛞 IMAGE DIFF
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 IMAGE DIFF](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
+  alt="Generate Complimentary, Triadic and Tetradic color sets" \>
+
+## CALC
+
+
+### 🛞 VALUE
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 EXPORT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
+  alt="Generate Complimentary, Triadic and Tetradic color sets" \>
+
+### 🛞 CONVERT
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 IMAGE DIFF](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
+  alt="Generate Complimentary, Triadic and Tetradic color sets" \>
+
+### 🛞 CALC OP UNARY
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 EXPORT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
+  alt="Generate Complimentary, Triadic and Tetradic color sets" \>
+
+### 🛞 CALC OP BINARY
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 IMAGE DIFF](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
+  alt="Generate Complimentary, Triadic and Tetradic color sets" \>
+
+### 🛞 LERP
+Generate Complimentary, Triadic and Tetradic color sets
+
+![🛞 IMAGE DIFF](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+
+<img style="display: block; margin-left: auto; margin-right: auto; width: 100%;" 
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_theory-simple.png" 
+  alt="Generate Complimentary, Triadic and Tetradic color sets" \>
+
+## ANIMATE
 
 ### 🕛 TICK
 Periodic pulse exporting normalized, delta since last pulse and count
@@ -151,26 +219,50 @@ Periodic and Non-Periodic Sinosodials
 ![🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_wave_generator.png "Periodic and Non-Periodic Sinosodials")
 
 ## FLOW
-Control the way ComfyUI routes and uses nodes when caluclating
-
-
-### ✋ DELAY
-Pause or hold outputs
-
-![✋ ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_delay.png "Pause or hold outputs")
+Control the way ComfyUI routes and uses nodes when calculating
 
 ### 🕵🏽 COMPARISON
 A=B, A!=B, A&gt;B, A>=B, A&lt;B, A<=B
 
 ![🕵🏽 COMPARISON](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_comparison.png "A=B, A!=B, A&gt;B, A>=B, A&lt;B, A<=B")
 
-### 🔀 IF-THEN-ELSE
+### ✋ DELAY
+Pause or hold outputs
+
+![✋ DELAY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_delay.png "Pause or hold outputs")
+
+### HOLD
+IF A THEN B ELSE C
+
+![🔀 IF-THEN-ELSE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/flow/if-then-else/node_flow-if-then-else.png "IF A THEN B ELSE C")
+
+### SELECT
 IF A THEN B ELSE C
 
 ![🔀 IF-THEN-ELSE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/flow/if-then-else/node_flow-if-then-else.png "IF A THEN B ELSE C")
 
 ## DEVICE
 Load images from system cameras, monitors and URL resources.
+
+### 🎹 MIDI READER
+Capture a MIDI port and pass controls through to Comfy
+
+![🎹 MIDI READER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/midi_reader/node_device-midi_reader.png "Capture a MIDI port and pass controls through to Comfy")
+
+### 🎹 MIDI MESSAGE
+Capture a MIDI port and pass controls through to Comfy
+
+![🎹 MIDI MESSAGE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/midi_reader/node_device-midi_reader.png "Capture a MIDI port and pass controls through to Comfy")
+
+### 🎹 MIDI FILTER
+Capture a MIDI port and pass controls through to Comfy
+
+![🎹 MIDI FILTER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/midi_reader/node_device-midi_reader.png "Capture a MIDI port and pass controls through to Comfy")
+
+### 🎹 MIDI FILTER EZ
+Capture a MIDI port and pass controls through to Comfy
+
+![🎹 MIDI FILTER EZ](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/midi_reader/node_device-midi_reader.png "Capture a MIDI port and pass controls through to Comfy")
 
 ### 📺 STREAM READER
 Connect system media directly into ComfyUI workflows
@@ -189,22 +281,18 @@ Connect system media directly into ComfyUI workflows
 
 ### 🎞️ STREAM WRITER
 Broadcast ComfyUI Node outputs to custom web server endpoint
-![🎞️ STREAM WRITER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/stream_writer/node_device-stream_writer.png "Broadcast ComfyUI Node outputs to custom web server endpoint")
 
-### 🎹 MIDI PORT
-Capture a MIDI port and pass controls through to Comfy
-![🎹 MIDI PORT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/midi_reader/node_device-midi_reader.png "Capture a MIDI port and pass controls through to Comfy")
+![🎞️ STREAM WRITER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/device/stream_writer/node_device-stream_writer.png "Broadcast ComfyUI Node outputs to custom web server endpoint")
 
 ## AUDIO
 
 ### 🎶 GRAPH AUDIO
 Export an audio file as a linear waveform along with the linear wave data
+
 ![🎶 GRAPH AUDIO](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/audio/graph_wave/node_audio-graph_wave.png "Export an audio file as a linear waveform along with the linear wave data")
 
-## CALC
-
-
 ## UTILITY
+
 
 ### ⚙️ OPTIONS
 Change Jovimetrix Global Options
