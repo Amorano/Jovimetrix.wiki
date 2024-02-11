@@ -1,0 +1,33 @@
+
+
+# 🗃 QUEUE
+Cycle lists of images files or strings for node inputs
+
+![🗃 QUEUE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_queue.png "Cycle lists of images files or strings for node inputs")
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_queue-simple.png"
+  alt="Cycle lists of images files or strings for node inputs" />
+
+# 📓 AKASHIC
+Display the top level attributes of an output
+
+![📓 AKASHIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_akashic.png "Display the top level attributes of an output")
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_akashic-simple.png"
+  alt="Display the top level attributes of an output" />
+
+# 📈 VALUE GRAPH
+Graphs historical execution run values
+
+![📈 VALUE GRAPH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_value_graph.png "Graphs historical execution run values")
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_value_graph-simple.png"
+  alt="Graphs historical execution run values" />
+
+# 🚌 RE-ROUTE
+Pass all data because the default is broken on connection
+
+![🚌 RE-ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_re-route.png "Pass all data because the default is broken on connection")
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_re-route-simple.png"
+  alt="Pass all data because the default is broken on connection" />
