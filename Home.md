@@ -1,5 +1,69 @@
-<b><code>COPY IMAGES INTO COMFYUI TO LOAD SHOWN WORKFLOW</code></b>
+> CAUTION]
+> <h3><p align="center">⚠️ SUBJECT TO CHANGE PRIOR TO VERSION 1.0. USE AT YOUR OWN RISK ⚠️</p></h3>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Amorano/Jovimetrix-examples/blob/master/res/logo-jovimetrix.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Amorano/Jovimetrix-examples/blob/master/res/logo-jovimetrix-light.png">
+  <img alt="ComfyUI Nodes for procedural masking, live composition and video manipulation">
+</picture>
+
+<h3><p align="center">
+<a href="https://github.com/comfyanonymous/ComfyUI">COMFYUI</a> Nodes for procedural masking, live composition and video manipulation
+</p></h3>
+
+<!---------------------------------------------------------------------------->
+
+# WHAT IS THE POINT?
+
+There are many ways to do composition and it is apparent that is a large portion of what Computer Vision - aka contemporaneous "A.I" - is invented to resolve.
+
+While diffusers and latent hallucinations can make many amazing things at the moment, there is still a need to resolve final "frames" in something else like Krita (For static 2D), Calvary (for motion graphics) or [Davinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) for movie editing.
+
+The main goal of Jovimetrix is to suppliment those external workflows before the need to use them.
+
+## TARGETS
+
+* animation / motion graphics
+* traditional image blending
+* support masks as an image channel
+* improved UX
+** custom node colorization
+** node favorites
+
+# INSTALLATION
+
+If you have [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager) installed you can search for Jovimetrix and install from the manager's database.
+
+## GIFSKI SUPPORT
+
+If you have [GIFSKI](https://gif.ski/) installed you can enable the option for the Export Node to use GIFSKI when outputting frames.
+
+You will need to add an environment var so it knows you have it installed and where:
+
+set JOV_GIFSKI=[path to gifski]
+
+Once set the GIFSKI option should appear in the Export Node drop down list of output target formats.
+
+## FFMEPG
+
+The audio nodes require FFMPEG. You can find the official [FFMPEG](https://ffmpeg.org "official FFMPEG binaries") here. Follow it's installation instructions for your specific operating system.
+
+## MANUAL INSTALL
+To manually install, clone the repository into your ComfyUI custom_nodes directory. You can clone the repository with the command:
+```
+git clone https://github.com/Amorano/Jovimetrix.git
+```
+You can then install the requirements by using the command:
+```
+.\python_embed\python.exe -s -m pip install -r requirements.txt
+```
+If you are using a <code>virtual environment</code> (<code><i>venv</i></code>), make sure it is activated before installation. Then install the requirements with the command:
+```
+pip install -r requirements.txt
+```
+<!---------------------------------------------------------------------------->
+
+# [NODE REFERENCE](https://github.com/Amorano/Jovimetrix/wiki)
 
 [CREATE](https://github.com/Amorano/Jovimetrix/wiki/CREATE#create) | &nbsp;
 ---|---
@@ -8,14 +72,14 @@
 [TEXT GENERATOR 📝](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-text-generator)|Uses any system font with auto-fit or manual placement.
 [STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram)|Make a magic eye stereograms.
 [GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl)|GLSL Shader support
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [ADJUST](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#adjust) | &nbsp;
 ---|---
 [ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#%EF%B8%8F-adjust)|Blur, Sharpen, Emboss, Levels, HSV, Edge detection.
 [COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-color-match)|Project the colors of one image  onto another or use a pre-defined color target.
 [THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-threshold)|Clip an input based on a mid point value.
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [COMPOSE](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE) | &nbsp;
 ---|---
@@ -26,13 +90,13 @@
 [STACK ➕](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-stack)|Union multiple latents horizontal, vertical or in a grid.
 [CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-crop)|Clip away sections of an image and backfill with optional color matte.
 [COLOR THEORY 🛞](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory)|Generate Complimentary, Triadic and Tetradic color sets.
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [IMAGE](https://github.com/Amorano/Jovimetrix/wiki/IMAGE) | &nbsp;
 ---|---
 [EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-export)|Take your frames out static or animated (GIF)
 [IMAGE DIFF 📏](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-image_diff)|Explicitly show the differences between two images via self-similarity index
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [CALC](https://github.com/Amorano/Jovimetrix/wiki/CALC) | &nbsp;
 ---|---
@@ -41,13 +105,13 @@
 [CALC OP UNARY 🎲](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-unary)|Perform a Unary Operation on an input.
 [CALC OP BINARY 🌟](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-binary)|Perform a Binary Operation on two inputs.
 [LERP 🔰](https://github.com/Amorano/Jovimetrix/wiki/CALC#-lerp)|Interpolate between two values with or without a smoothing.
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [ANIMATE](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE) | &nbsp;
 ---|---
 [TICK ⏱](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-tick)|Periodic pulse exporting normalized, delta since last pulse and count.
 [WAVE GENERATOR 🌊](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-wave_generator)|Periodic and Non-Periodic Sinosodials.
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [FLOW](https://github.com/Amorano/Jovimetrix/wiki/FLOW) | &nbsp;
 ---|---
@@ -55,7 +119,7 @@
 [DELAY ✋🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-delay)|Delay traffic. Electrons on the data bus go round.
 [HOLD VALUE 🫴🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-hold-value)|When engaged will send the last value it had even with new values arriving.
 [IF-THEN-ELSE 🔀](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-if-then-else)|IF <valid> then A else B
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [DEVICE](https://github.com/Amorano/Jovimetrix/wiki/DEVICE) | &nbsp;
 ---|---
@@ -65,12 +129,12 @@
 [MIDI FILTER EZ ❇️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter-ez)|Filter MIDI messages by channel, message type or value.
 [STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader)|Connect system media devices and remote streams into ComfyUI workflows.
 [STREAM WRITER🎞️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-stream-writer)|Broadcast ComfyUI Node outputs to custom webserver endpoint.
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [AUDIO](https://github.com/Amorano/Jovimetrix/wiki/AUDIO) | &nbsp;
 ---|---
 [GRAPH WAVE▶ ılıılı](https://github.com/Amorano/Jovimetrix/wiki/AUDIO#-graph-wave)|Import and display audio linear waveform data.
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [UTILITY](https://github.com/Amorano/Jovimetrix/wiki/UTILITY) | &nbsp;
 ---|---
@@ -79,7 +143,7 @@
 [QUEUE🗃](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-queue)|Cycle lists of images files or strings for node inputs.
 [SELECT🤏🏽](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-select)|Select an item from a user explicit list of inputs.
 [RE-ROUTE🚌](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-re-route)|Pass all data because the default is broken on connection
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
 
 [GLSL](https://github.com/Amorano/Jovimetrix/wiki/GLSL) | &nbsp;
 ---|---
@@ -93,4 +157,27 @@
 [GLSL - ROTATE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-rotate)|Rotate an input.
 [GLSL - TILER](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-tiler)|A tiling utility wip.
 [GLSL - VFX](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-vfx)|Various Video Effects.
-<img width=150/>|<img width=800/>
+<img width=225/>|<img width=800/>
+
+<!---------------------------------------------------------------------------->
+
+# ACKNOWLEDGEMENTS
+
+Everyone mentioned here has been tireless in helping me, at some point, construct all the material in Jovimetrix.
+
+&nbsp; | &nbsp;
+---|---
+[Stable Diffusion](https://stability.ai/stable-diffusion/)|without this, we would all still only be using pixel pushing tools
+[ComfyUI](https://github.com/comfyanonymous/ComfyUI)|Thank You! for existing
+<img width=225/>|<img width=auto/>
+
+## COMFY DEVELOPERS & NODE MAKERS & COMMUNITY BUILDERS
+
+&nbsp; | &nbsp; | &nbsp;
+---|---|---
+[comfy](https://github.com/comfyanonymous)|[Chris Goringe](https://github.com/chrisgoringe)|[Purz](https://github.com/purzbeats)
+[pythongosssss](https://github.com/pythongosssss)|[melmass](https://github.com/melMass)|[Fizzledorf](https://github.com/Fizzledorf)
+[Dr. Lt. Data](https://github.com/ltdrdata)|[Trung0246](https://github.com/Trung0246)|[Fannovel16](https://github.com/Fannovel16)
+[Kijai](https://github.com/Kijai)|[WASasquatch](https://github.com/WASasquatch)|[MatisseTec](https://github.com/MatissesProjects)
+[rgthree](https://github.com/rgthree)|[Suzue1](https://github.com/Suzie1)
+<img width=250/>|<img width=250/>|<img width=250/>
