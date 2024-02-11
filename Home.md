@@ -3,11 +3,11 @@
 
 [CREATE](https://github.com/Amorano/Jovimetrix/wiki#create) | &nbsp;
 ---|---
-[CONSTANT 🟪](https://github.com/Amorano/Jovimetrix/wiki#-constant)|Create a single RGBA block of color. Useful for masks, overlays and general filtering.
-[SHAPE GENERATOR ✨](https://github.com/Amorano/Jovimetrix/wiki#-shape-generator)|Generate polyhedra for masking or texture work.
-[TEXT GENERATOR 📝](https://github.com/Amorano/Jovimetrix/wiki#-text-generator)|Uses any system font with auto-fit or manual placement.
-[STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix/wiki#-stereogram)|Make a magic eye stereograms.
-[GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki#-glsl)|GLSL Shader support
+[CONSTANT 🟪](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-constant)|Create a single RGBA block of color. Useful for masks, overlays and general filtering.
+[SHAPE GENERATOR ✨](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-shape-generator)|Generate polyhedra for masking or texture work.
+[TEXT GENERATOR 📝](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-text-generator)|Uses any system font with auto-fit or manual placement.
+[STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram)|Make a magic eye stereograms.
+[GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl)|GLSL Shader support
 <img width=150/>|<img width=800/>
 
 [ADJUST](https://github.com/Amorano/Jovimetrix/wiki#adjust) | &nbsp;
