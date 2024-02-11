@@ -17,30 +17,30 @@
 [THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-threshold)|Clip an input based on a mid point value.
 <img width=150/>|<img width=800/>
 
-[COMPOSE](https://github.com/Amorano/Jovimetrix/wiki#compose) | &nbsp;
+[COMPOSE](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE) | &nbsp;
 ---|---
-[BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki#-blend)|Applies selected operation to 2 inputs with optional mask using a linear blend (alpha).
-[PIXEL SPLIT 💔](https://github.com/Amorano/Jovimetrix/wiki#-pixel-split)|Splits images into constituent R, G and B and A channels.
-[PIXEL MERGE 🫂](https://github.com/Amorano/Jovimetrix/wiki#-pixel-merge)|Combine 3 or 4 inputs into a single image
-[TRANSFORM 🏝️](https://github.com/Amorano/Jovimetrix/wiki#-transform)|Translate, Rotate, Scale, Tile, Mirror, Re-project and invert an input.
-[STACK ➕](https://github.com/Amorano/Jovimetrix/wiki#-stack)|Union multiple latents horizontal, vertical or in a grid.
-[CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki#-crop)|Clip away sections of an image and backfill with optional color matte.
-[COLOR THEORY 🛞](https://github.com/Amorano/Jovimetrix/wiki#-color-theory)|Generate Complimentary, Triadic and Tetradic color sets.
+[TRANSFORM 🏝️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-transform)|Translate, Rotate, Scale, Tile, Mirror, Re-project and invert an input.
+[BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-blend)|Applies selected operation to 2 inputs with optional mask using a linear blend (alpha).
+[PIXEL SPLIT 💔](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-split)|Splits images into constituent R, G and B and A channels.
+[PIXEL MERGE 🫂](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-merge)|Combine 3 or 4 inputs into a single image
+[STACK ➕](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-stack)|Union multiple latents horizontal, vertical or in a grid.
+[CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-crop)|Clip away sections of an image and backfill with optional color matte.
+[COLOR THEORY 🛞](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory)|Generate Complimentary, Triadic and Tetradic color sets.
 <img width=150/>|<img width=800/>
 
-[IMAGE](https://github.com/Amorano/Jovimetrix/wiki#image) | &nbsp;
+[IMAGE](https://github.com/Amorano/Jovimetrix/wiki/IMAGE) | &nbsp;
 ---|---
-[EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki#-export)|Take your frames out static or animated (GIF)
-[IMAGE DIFF 📏](https://github.com/Amorano/Jovimetrix/wiki#-image_diff)|Explicitly show the differences between two images via self-similarity index
+[EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-export)|Take your frames out static or animated (GIF)
+[IMAGE DIFF 📏](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-image_diff)|Explicitly show the differences between two images via self-similarity index
 <img width=150/>|<img width=800/>
 
-[CALC](https://github.com/Amorano/Jovimetrix/wiki#calc) | &nbsp;
+[CALC](https://github.com/Amorano/Jovimetrix/wiki/CALC) | &nbsp;
 ---|---
-[VALUE #️⃣](https://github.com/Amorano/Jovimetrix/wiki#-value)|Create a value for most types; also universal constants.
-[CONVERT🧬](https://github.com/Amorano/Jovimetrix/wiki#-convert)|Convert INT, FLOAT, VEC*, STRING and BOOL.
-[CALC OP UNARY 🎲](https://github.com/Amorano/Jovimetrix/wiki#-calc-op-unary)|Perform a Unary Operation on an input.
-[CALC OP BINARY 🌟](https://github.com/Amorano/Jovimetrix/wiki#-calc-op-binary)|Perform a Binary Operation on two inputs.
-[LERP 🔰](https://github.com/Amorano/Jovimetrix/wiki#-lerp)|Interpolate between two values with or without a smoothing.
+[VALUE #️⃣](https://github.com/Amorano/Jovimetrix/wiki/CALC#-value)|Create a value for most types; also universal constants.
+[CONVERT🧬](https://github.com/Amorano/Jovimetrix/wiki/CALC#-convert)|Convert INT, FLOAT, VEC*, STRING and BOOL.
+[CALC OP UNARY 🎲](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-unary)|Perform a Unary Operation on an input.
+[CALC OP BINARY 🌟](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-binary)|Perform a Binary Operation on two inputs.
+[LERP 🔰](https://github.com/Amorano/Jovimetrix/wiki/CALC#-lerp)|Interpolate between two values with or without a smoothing.
 <img width=150/>|<img width=800/>
 
 [ANIMATE](https://github.com/Amorano/Jovimetrix/wiki#animate) | &nbsp;
