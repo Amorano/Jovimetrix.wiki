@@ -43,55 +43,55 @@
 [LERP 🔰](https://github.com/Amorano/Jovimetrix/wiki/CALC#-lerp)|Interpolate between two values with or without a smoothing.
 <img width=150/>|<img width=800/>
 
-[ANIMATE](https://github.com/Amorano/Jovimetrix/wiki#animate) | &nbsp;
+[ANIMATE](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE) | &nbsp;
 ---|---
-[TICK ⏱](https://github.com/Amorano/Jovimetrix/wiki#-tick)|Periodic pulse exporting normalized, delta since last pulse and count.
-[WAVE GENERATOR 🌊](https://github.com/Amorano/Jovimetrix/wiki#-wave_generator)|Periodic and Non-Periodic Sinosodials.
+[TICK ⏱](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-tick)|Periodic pulse exporting normalized, delta since last pulse and count.
+[WAVE GENERATOR 🌊](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-wave_generator)|Periodic and Non-Periodic Sinosodials.
 <img width=150/>|<img width=800/>
 
-[FLOW](https://github.com/Amorano/Jovimetrix/wiki#flow) | &nbsp;
+[FLOW](https://github.com/Amorano/Jovimetrix/wiki/FLOW) | &nbsp;
 ---|---
-[COMPARISON 🕵🏽](https://github.com/Amorano/Jovimetrix/wiki#-comparison)|Compare two inputs: A=B, A!=B, A>B, A>=B, A<B, A<=B
-[DELAY ✋🏽](https://github.com/Amorano/Jovimetrix/wiki#-delay)|Delay traffic. Electrons on the data bus go round.
-[HOLD VALUE 🫴🏽](https://github.com/Amorano/Jovimetrix/wiki#-hold-value)|When engaged will send the last value it had even with new values arriving.
-[IF-THEN-ELSE 🔀](https://github.com/Amorano/Jovimetrix/wiki#-if-then-else)|IF <valid> then A else B
+[COMPARISON 🕵🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-comparison)|Compare two inputs: A=B, A!=B, A>B, A>=B, A<B, A<=B
+[DELAY ✋🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-delay)|Delay traffic. Electrons on the data bus go round.
+[HOLD VALUE 🫴🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-hold-value)|When engaged will send the last value it had even with new values arriving.
+[IF-THEN-ELSE 🔀](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-if-then-else)|IF <valid> then A else B
 <img width=150/>|<img width=800/>
 
-[DEVICE](https://github.com/Amorano/Jovimetrix/wiki#device) | &nbsp;
+[DEVICE](https://github.com/Amorano/Jovimetrix/wiki/DEVICE) | &nbsp;
 ---|---
-[MIDI READER🎹](https://github.com/Amorano/Jovimetrix/wiki#-midi-reader)|Capture MIDI devices and pass the data into Comfy.
-[MIDI MESSAGE🎛️](https://github.com/Amorano/Jovimetrix/wiki#-midi-message)|Expands a MIDI message into its values.
-[MIDI FILTER ✳️](https://github.com/Amorano/Jovimetrix/wiki#-midi-filter)|Filter MIDI messages by channel, message type or value.
-[MIDI FILTER EZ ❇️](https://github.com/Amorano/Jovimetrix/wiki#-midi-filter-ez)|Filter MIDI messages by channel, message type or value.
-[STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki#-stream-reader)|Connect system media devices and remote streams into ComfyUI workflows.
-[STREAM WRITER🎞️](https://github.com/Amorano/Jovimetrix/wiki#-stream-writer)|Broadcast ComfyUI Node outputs to custom webserver endpoint.
+[MIDI READER🎹](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-reader)|Capture MIDI devices and pass the data into Comfy.
+[MIDI MESSAGE🎛️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-message)|Expands a MIDI message into its values.
+[MIDI FILTER ✳️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-filter)|Filter MIDI messages by channel, message type or value.
+[MIDI FILTER EZ ❇️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-filter-ez)|Filter MIDI messages by channel, message type or value.
+[STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader)|Connect system media devices and remote streams into ComfyUI workflows.
+[STREAM WRITER🎞️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-writer)|Broadcast ComfyUI Node outputs to custom webserver endpoint.
 <img width=150/>|<img width=800/>
 
-[AUDIO](https://github.com/Amorano/Jovimetrix/wiki#audio) | &nbsp;
+[AUDIO](https://github.com/Amorano/Jovimetrix/wiki/AUDIO) | &nbsp;
 ---|---
-[GRAPH WAVE▶ ılıılı](https://github.com/Amorano/Jovimetrix/wiki#-graph-wave)|Import and display audio linear waveform data.
+[GRAPH WAVE▶ ılıılı](https://github.com/Amorano/Jovimetrix/wiki/AUDIO#-graph-wave)|Import and display audio linear waveform data.
 <img width=150/>|<img width=800/>
 
-[UTILITY](https://github.com/Amorano/Jovimetrix/wiki#utility) | &nbsp;
+[UTILITY](https://github.com/Amorano/Jovimetrix/wiki/UTILITY) | &nbsp;
 ---|---
-[VALUE GRAPH📈](https://github.com/Amorano/Jovimetrix/wiki#-value-graph)|Graphs historical execution run values
-[AKASHIC📓](https://github.com/Amorano/Jovimetrix/wiki#-akashic)|Display the top level attributes of an output
-[QUEUE🗃](https://github.com/Amorano/Jovimetrix/wiki#-queue)|Cycle lists of images files or strings for node inputs.
-[SELECT🤏🏽](https://github.com/Amorano/Jovimetrix/wiki#-select)|Select an item from a user explicit list of inputs.
-[RE-ROUTE🚌](https://github.com/Amorano/Jovimetrix/wiki#-re-route)|Pass all data because the default is broken on connection
+[VALUE GRAPH📈](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-value-graph)|Graphs historical execution run values
+[AKASHIC📓](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-akashic)|Display the top level attributes of an output
+[QUEUE🗃](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-queue)|Cycle lists of images files or strings for node inputs.
+[SELECT🤏🏽](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-select)|Select an item from a user explicit list of inputs.
+[RE-ROUTE🚌](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-re-route)|Pass all data because the default is broken on connection
 <img width=150/>|<img width=800/>
 
-[GLSL](https://github.com/Amorano/Jovimetrix/wiki#glsl) | &nbsp;
+[GLSL](https://github.com/Amorano/Jovimetrix/wiki/GLSL) | &nbsp;
 ---|---
-[GLSL - GRAYSCALE](https://github.com/Amorano/Jovimetrix/wiki#-glsl-grayscale)|Converts input to grayscale.
-[GLSL - NOISE](https://github.com/Amorano/Jovimetrix/wiki#-glsl-noise)|Various noise functions
-[GLSL - PATTERN](https://github.com/Amorano/Jovimetrix/wiki#-glsl-pattern)|Pattern factory wip.
-[GLSL - POLYGON](https://github.com/Amorano/Jovimetrix/wiki#-glsl-polygon)|Make convex polygons
-[GLSL - MAP](https://github.com/Amorano/Jovimetrix/wiki#-glsl-map)|Re-project an image
-[GLSL - SELECT RANGE](https://github.com/Amorano/Jovimetrix/wiki#-glsl-select-range)|Select a value range from an image for masking.
-[GLSL - MIRROR](https://github.com/Amorano/Jovimetrix/wiki#-glsl-mirror)|Mirror an input with an optional custom pivot.
-[GLSL - ROTATE](https://github.com/Amorano/Jovimetrix/wiki#-glsl-rotate)|Rotate an input.
-[GLSL - TILER](https://github.com/Amorano/Jovimetrix/wiki#-glsl-tiler)|A tiling utility wip.
-[GLSL - VFX](https://github.com/Amorano/Jovimetrix/wiki#-glsl-vfx)|Various Video Effects.
+[GLSL - GRAYSCALE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-grayscale)|Converts input to grayscale.
+[GLSL - NOISE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-noise)|Various noise functions
+[GLSL - PATTERN](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-pattern)|Pattern factory wip.
+[GLSL - POLYGON](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-polygon)|Make convex polygons
+[GLSL - MAP](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-map)|Re-project an image
+[GLSL - SELECT RANGE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-select-range)|Select a value range from an image for masking.
+[GLSL - MIRROR](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-mirror)|Mirror an input with an optional custom pivot.
+[GLSL - ROTATE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-rotate)|Rotate an input.
+[GLSL - TILER](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-tiler)|A tiling utility wip.
+[GLSL - VFX](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-vfx)|Various Video Effects.
 <img width=150/>|<img width=800/>
 
