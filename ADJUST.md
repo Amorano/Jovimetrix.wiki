@@ -1,6 +1,6 @@
 Manipulate pixels with effects
 
-## 🕸️ ADJUST
+# 🕸️ ADJUST
 Blur, Sharpen and Emboss an input
 
 ![🕸️ ADJUST](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_adjust.png "Blur, Sharpen and Emboss an input")
@@ -9,7 +9,7 @@ Blur, Sharpen and Emboss an input
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_adjust-simple.png"
   alt="Blur, Sharpen and Emboss an input" />
 
-## 💞 COLOR MATCH
+# 💞 COLOR MATCH
 Color match based on a B input or template color maps
 
 ![💞 COLOR MATCH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_match.png "Color match based on a B input or template color maps")
@@ -17,7 +17,7 @@ Color match based on a B input or template color maps
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_color_match-simple.png" alt="Color match based on a B input or template color maps"> />
 
-## 📉 THRESHOLD
+# 📉 THRESHOLD
 Clip an input based on a mid point value
 
 ![📉 THRESHOLD](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_threshold.png "Clip an input based on a mid point value")
