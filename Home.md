@@ -1,7 +1,7 @@
 <b><code>COPY IMAGES INTO COMFYUI TO LOAD SHOWN WORKFLOW</code></b>
 
 
-[CREATE](https://github.com/Amorano/Jovimetrix/wiki#create) | &nbsp;
+[CREATE](https://github.com/Amorano/Jovimetrix/wiki/CREATE#create) | &nbsp;
 ---|---
 [CONSTANT 🟪](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-constant)|Create a single RGBA block of color. Useful for masks, overlays and general filtering.
 [SHAPE GENERATOR ✨](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-shape-generator)|Generate polyhedra for masking or texture work.
@@ -10,11 +10,11 @@
 [GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl)|GLSL Shader support
 <img width=150/>|<img width=800/>
 
-[ADJUST](https://github.com/Amorano/Jovimetrix/wiki#adjust) | &nbsp;
+[ADJUST](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#adjust) | &nbsp;
 ---|---
-[ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki#-adjust)|Blur, Sharpen, Emboss, Levels, HSV, Edge detection.
-[COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki#-color-match)|Project the colors of one image  onto another or use a pre-defined color target.
-[THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki#-threshold)|Clip an input based on a mid point value.
+[ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#%EF%B8%8F-adjust)|Blur, Sharpen, Emboss, Levels, HSV, Edge detection.
+[COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-color-match)|Project the colors of one image  onto another or use a pre-defined color target.
+[THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-threshold)|Clip an input based on a mid point value.
 <img width=150/>|<img width=800/>
 
 [COMPOSE](https://github.com/Amorano/Jovimetrix/wiki#compose) | &nbsp;
