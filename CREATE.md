@@ -18,6 +18,15 @@ Generate polyhedra for masking or texture work
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_shape_generator-simple.png"
   alt="Generate images and masks in various polygonal shapes"/>
 
+# 📝 TEXT GENERATOR
+Generate text or single character batches using any system font
+
+![📝 TEXT GENERATOR](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_text_generator.png "Generate text or single character batches using any system font")
+
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_text_generator-simple.png"
+  alt="Generate text or single character batches using any system font"/>
+
 # 📻 STEREOGRAM
 Make a magic eye stereograms.
 
