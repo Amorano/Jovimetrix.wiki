@@ -23,5 +23,5 @@ Clip an input based on a mid point value
 ![📉 THRESHOLD](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_threshold.png "Clip an input based on a mid point value")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_adjust-threshold-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_threshold-simple.png"
   alt="Clip an input based on a mid point value" />
