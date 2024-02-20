@@ -42,15 +42,15 @@ Connect system media devices and remote streams into ComfyUI workflows
 ![📺 STREAM READER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_stream_reader.png "Connect system media devices and remote streams into ComfyUI workflows")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_stream_reader-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_stream_reader-simple.png"
   alt="Simple webcam capture setup" />
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_stream_reader-mask.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/complex/node_stream_reader-mask.png"
   alt="Webcam with a simple shape mask for realtime overlay" />
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_stream_reader-multiple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/complex/node_stream_reader-multiple.png"
   alt="Complex filtering with webcams" />
 
 # 🎞️ STREAM WRITER
