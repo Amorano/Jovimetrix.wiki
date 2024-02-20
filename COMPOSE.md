@@ -36,13 +36,13 @@ Combines multiple inputs into a single block of pixels
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_pixel_merge-simple.png"
   alt="Combines multiple inputs into a single block of pixels" />
 
-# ➕ MERGE
+# ➕ STACK
 Combine two inputs into a new image, side by side, top-down or in a grid
 
-![➕ MERGE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_merge.png "Combine two inputs into a new image, side by side, top-down or in a grid")
+![➕ STACK](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_stack.png "Combine two inputs into a new image, side by side, top-down or in a grid")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_merge-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_stack-simple.png"
   alt="Combine two inputs into a new image, side by side, top-down or in a grid" />
 
 # ✂️ CROP
