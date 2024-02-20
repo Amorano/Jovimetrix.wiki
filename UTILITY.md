@@ -27,18 +27,18 @@ Graphs historical execution run values
 # 🚌 RE-ROUTE
 Pass all data because the default is broken on connection
 
-![🚌 RE-ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_re-route.png "Pass all data because the default is broken on connection")
+![🚌 RE-ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_reroute.png "Pass all data because the default is broken on connection")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_re-route-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_reroute-simple.png"
   alt="Pass all data because the default is broken on connection" />
 
 
 # 📏 IMAGE DIFF
 Pass all data because the default is broken on connection
 
-![📏 IMAGE DIFF](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_image-diff.png "Explicitly show the differences between two images via self-similarity index.")
+![📏 IMAGE DIFF](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_image_diff.png "Explicitly show the differences between two images via self-similarity index.")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_image-diff-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_image_diff-simple.png"
   alt="Explicitly show the differences between two images via self-similarity index." />
 
 # 📽 EXPORT
