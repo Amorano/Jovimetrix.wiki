@@ -32,6 +32,13 @@ Pass all data because the default is broken on connection
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_reroute-simple.png"
   alt="Pass all data because the default is broken on connection" />
 
+# 🤏🏽 SELECT
+Select an item from a user explicit list of inputs.
+
+![🤏🏽 SELECT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_select.png "Select an item from a user explicit list of inputs.")
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_select-simple.png"
+  alt="Select an item from a user explicit list of inputs." />
 
 # 📏 IMAGE DIFF
 Pass all data because the default is broken on connection
