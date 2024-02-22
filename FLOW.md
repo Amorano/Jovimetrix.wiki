@@ -21,10 +21,10 @@ Pause or hold outputs
 # 🫴🏽 HOLD
 When engaged will send the last value it had even with new values arriving.
 
-![🫴🏽 HOLD](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_hold.png "When engaged will send the last value it had even with new values arriving.")
+![🫴🏽 HOLD](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_hold_value.png "When engaged will send the last value it had even with new values arriving.")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_hold-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_hold_value-simple.png"
   alt="When engaged will send the last value it had even with new values arriving." />
 
 # 🤏🏽 SELECT
