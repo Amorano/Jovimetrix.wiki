@@ -24,12 +24,12 @@ Graphs historical execution run values
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_value_graph-simple.png"
   alt="Graphs historical execution run values" />
 
-# 🚌 RE-ROUTE
+# 🚌 ROUTE
 Pass all data because the default is broken on connection
 
-![🚌 RE-ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_reroute.png "Pass all data because the default is broken on connection")
+![🚌 ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_route.png "Pass all data because the default is broken on connection")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_reroute-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_route-simple.png"
   alt="Pass all data because the default is broken on connection" />
 
 # 🤏🏽 SELECT
