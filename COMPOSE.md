@@ -48,7 +48,7 @@ Combine two inputs into a new image, side by side, top-down or in a grid
 # ✂️ CROP
 Clip away sections of an image and back-fill the matte
 
-![✂️ CROP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/comp/crop/node_crop.png "Clip away sections of an image and back-fill the matte")
+![✂️ CROP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_crop.png "Clip away sections of an image and back-fill the matte")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_crop-simple.png"
