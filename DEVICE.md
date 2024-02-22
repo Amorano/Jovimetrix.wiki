@@ -21,7 +21,7 @@ Expands a MIDI message into its values
 # ✳️ MIDI FILTER
 Filter MIDI messages by channel, message type or value
 
-![✳️ MIDI FILTER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_mini_filter.png "Filter MIDI messages by channel, message type or value")
+![✳️ MIDI FILTER](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_midi_filter.png "Filter MIDI messages by channel, message type or value")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_midi_filter-simple.png"
