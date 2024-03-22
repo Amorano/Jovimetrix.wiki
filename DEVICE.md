@@ -62,7 +62,6 @@ Broadcast ComfyUI Node outputs to custom webserver endpoint
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_stream_writer-simple.png"
   alt="Broadcast ComfyUI Node outputs to custom webserver endpoint" />
 
-
 # 🎥 SPOUT WRITER
 Send image data to Spout endpoints
 
@@ -71,3 +70,12 @@ Send image data to Spout endpoints
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_spout_writer-simple.png"
   alt="Send image data to Spout endpoints" />
+
+# 📺 AUDIO DEVICE
+Stream from System audio devices into ComfyUI workflows
+
+![📺 AUDIO DEVICE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_audio_device.png "Stream from System audio devices into ComfyUI workflows")
+
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_audio_device-simple.png"
+  alt="Stream from System audio devices into ComfyUI workflows" />
