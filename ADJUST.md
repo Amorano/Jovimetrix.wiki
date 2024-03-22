@@ -25,3 +25,12 @@ Clip an input based on a mid point value
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_threshold-simple.png"
   alt="Clip an input based on a mid point value" />
+
+# 👁‍🗨 COLORBLIND
+Transform an image into specific color blind color space
+
+![👁‍🗨 COLORBLIND](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_colorblind.png "Transform an image into specific color blind color space")
+
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_colorblind-simple.png"
+  alt="Transform an image into specific color blind color space" />
