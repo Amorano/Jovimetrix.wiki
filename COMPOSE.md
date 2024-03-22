@@ -36,6 +36,15 @@ Combines multiple inputs into a single block of pixels
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_pixel_merge-simple.png"
   alt="Combines multiple inputs into a single block of pixels" />
 
+# 🔃 PIXEL SWAP
+Swap inputs of one image with another or fill its channels with solids
+
+![🔃 Pixel Swap](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_pixel_swap.png "Swap inputs of one image with another or fill its channels with solids")
+
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_pixel_swap-simple.png"
+  alt="Swap inputs of one image with another or fill its channels with solids" />
+
 # ➕ STACK
 Combine two inputs into a new image, side by side, top-down or in a grid
 
