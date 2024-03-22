@@ -9,15 +9,6 @@ Create a value for most types; also universal constants
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_value-simple.png"
   alt="Create a value for most types; also universal constants" />
 
-# 🔰 LERP
-Interpolate between two values with or without a smoothing
-
-![🔰 CONVERT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_convert.png "Convert INT, FLOAT, VEC*, STRING and BOOL")
-
-<img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_convert-simple.png"
-  alt="Interpolate between two values with or without a smoothing" />
-
 # 🎲 CALC OP UNARY
 Perform a Unary Operation on an input
 
