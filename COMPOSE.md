@@ -9,10 +9,10 @@ Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the 
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_transform-simple.png"
   alt="Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the edges" />
 
-# BLEND ⚗️
+# ⚗️ BLEND
 Compose 2 inputs together with optional alpha mask along a linear blend
 
-![BLEND](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_blend.png "Compose 2 inputs together an alpha mask and linear blend scalar")
+![⚗️ BLEND](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_blend.png "Compose 2 inputs together an alpha mask and linear blend scalar")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_blend-simple.png"
