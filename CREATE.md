@@ -44,3 +44,13 @@ GLSL Shader support
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_glsl-simple.png"
   alt="GLSL Shader support" />
+
+
+# 🍧 GRADIENT
+Make a gradient mapped to a linear or polar coordinate system
+
+![🍧 GRADIENT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_gradient.png "Make a gradient mapped to a linear or polar coordinate system")
+
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_gradient-simple.png"
+  alt="Make a gradient mapped to a linear or polar coordinate system" />
