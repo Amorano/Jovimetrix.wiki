@@ -3,7 +3,7 @@ Make shapes, images and masks
 # CONSTANT 🟪
 Set a single RGB value. Useful for masks, overlays and general filtering
 
-[![CONSTANT 🟪](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT%20🟪/CONSTANT%20🟪.png "When you need a block of color")](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_constant.png)
+[![CONSTANT 🟪](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT%20🟪/CONSTANT%20🟪.png "When you need a block of color")](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT%20🟪/CONSTANT%20🟪.png)
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT%20🟪/CONSTANT%20🟪-simple.png"
