@@ -21,7 +21,7 @@ Generate polyhedra for masking or texture work
 # TEXT GENERATOR 📝
 Generate text or single character batches using any system font
 
-![TEXT GENERATOR 📝](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT GENERATOR%20📝/TEXT GENERATOR%20📝.png "Generate text or single character batches using any system font")
+![TEXT GENERATOR 📝](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GENERATOR%20📝/TEXT%20GENERATOR%20📝.png "Generate text or single character batches using any system font")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GENERATOR%20📝/TEXT%20GENERATOR%20📝-simple.png"
