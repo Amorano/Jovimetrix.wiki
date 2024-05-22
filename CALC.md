@@ -35,3 +35,11 @@ Interpolate between two values with or without a smoothing
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_lerp-simple.png"
   alt="Interpolate between two values with or without a smoothing" />
+
+# 😵 SWAP
+Swap vector positions within a vector or with another vector input
+
+![😵 SWAP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_swap.png "Swap vector positions within a vector or with another vector input")
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_swap-simple.png"
+  alt="Swap vector positions within a vector or with another vector input" />
