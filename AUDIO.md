@@ -1,7 +1,7 @@
-# 🎼 GRAPH WAVE
+# 🎼 LOAD WAVE
 Import audio waveform data
 
-![🎼 GRAPH WAVE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_load_wave.png "Import audio waveform data")
+![🎼 LOAD WAVE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_load_wave.png "Import audio waveform data")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_load_wave-simple.png"
