@@ -36,7 +36,7 @@ Make a magic eye stereograms.
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOGRAM/STEREOGRAM-simple.png"
   alt="Make a magic eye stereograms" />
 
-# STEREOSCOPIC (JOV) 🕶️
+# STEREOSCOPIC 🕶️
 Anaglyph style images
 
 ![STEREOSCOPIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC.png "Anaglyph style images")
