@@ -21,10 +21,10 @@ Perform a Unary Operation on an input
 # 🌟 OP BINARY
 Perform a Binary Operation on two inputs
 
-![🌟 OP BINARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op%20binary/op%20binary.png "Perform a Binary Operation on two inputs")
+![🌟 OP BINARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/OP%20BINARY/OP%20BINARY.png "Perform a Binary Operation on two inputs")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op%20binary/op%20binary-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/OP%20BINARY/OP%20BINARY-simple.png"
   alt="Perform a Binary Operation on two inputs" />
 
 # 🔰 LERP
