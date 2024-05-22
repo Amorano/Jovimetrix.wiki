@@ -14,21 +14,13 @@ Display the top level attributes of an output
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_akashic-simple.png"
   alt="Display the top level attributes of an output" />
 
-# 📈 VALUE GRAPH
+# 📈 GRAPH
 Graphs historical execution run values
 
 ![📈 VALUE GRAPH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_value_graph.png "Graphs historical execution run values")
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_value_graph-simple.png"
   alt="Graphs historical execution run values" />
-
-# 🚌 ROUTE
-Pass all data because the default is broken on connection
-
-![🚌 ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_route.png "Pass all data because the default is broken on connection")
-<img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_route-simple.png"
-  alt="Pass all data because the default is broken on connection" />
 
 # 🗃 QUEUE
 Cycle lists of images files or strings for node inputs
