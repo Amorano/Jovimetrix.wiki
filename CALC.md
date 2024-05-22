@@ -3,28 +3,28 @@ Convert or perform mathematical operations on value types.
 # 🧬 VALUE
 Create a value for most types; also universal constants
 
-![🧬 VALUE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node/value.png "Create a value for most types; also universal constants")
+![🧬 VALUE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/value.png "Create a value for most types; also universal constants")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node/value-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/value-simple.png"
   alt="Create a value for most types; also universal constants" />
 
 # 🎲 OP UNARY
 Perform a Unary Operation on an input
 
-![🎲 OP UNARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op_unary.png "Perform a Unary Operation on an input")
+![🎲 OP UNARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/OP%20UNARY/OP%20UNARY.png "Perform a Unary Operation on an input")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op_unary-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/OP%20UNARY/OP%20UNARY-simple.png"
   alt="Perform a Unary Operation on an input" />
 
 # 🌟 OP BINARY
 Perform a Binary Operation on two inputs
 
-![🌟 OP BINARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op_binary.png "Perform a Binary Operation on two inputs")
+![🌟 OP BINARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op%20binary/op%20binary.png "Perform a Binary Operation on two inputs")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op_binary-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/op%20binary/op%20binary-simple.png"
   alt="Perform a Binary Operation on two inputs" />
 
 # 🔰 LERP
