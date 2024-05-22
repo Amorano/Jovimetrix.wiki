@@ -9,22 +9,22 @@ Create a value for most types; also universal constants
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_value-simple.png"
   alt="Create a value for most types; also universal constants" />
 
-# 🎲 CALC OP UNARY
+# 🎲 OP UNARY
 Perform a Unary Operation on an input
 
-![🎲 CALC OP UNARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_calc_op_unary.png "Perform a Unary Operation on an input")
+![🎲 OP UNARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_op_unary.png "Perform a Unary Operation on an input")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_calc_op_unary-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_op_unary-simple.png"
   alt="Perform a Unary Operation on an input" />
 
-# 🌟 CALC OP BINARY
+# 🌟 OP BINARY
 Perform a Binary Operation on two inputs
 
-![🌟 CALC OP BINARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_calc_op_binary.png "Perform a Binary Operation on two inputs")
+![🌟 OP BINARY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_op_binary.png "Perform a Binary Operation on two inputs")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_calc_op_binary-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_op_binary-simple.png"
   alt="Perform a Binary Operation on two inputs" />
 
 # 🔰 LERP
