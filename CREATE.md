@@ -12,7 +12,7 @@ Set a single RGB value. Useful for masks, overlays and general filtering
 # SHAPE GENERATOR ✨
 Generate polyhedra for masking or texture work
 
-![SHAPE GENERATOR ✨](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SHAPE%20GEN/SHAPE%20GEN.png "Generate images and masks in various polygonal shapes")
+![SHAPE GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SHAPE%20GEN/SHAPE%20GEN.png "Generate images and masks in various polygonal shapes")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SHAPE%20GEN/SHAPE%20GEN-simple.png"
@@ -21,7 +21,7 @@ Generate polyhedra for masking or texture work
 # TEXT GENERATOR 📝
 Generate text or single character batches using any system font
 
-![TEXT GENERATOR 📝](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN.png "Generate text or single character batches using any system font")
+![TEXT GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN.png "Generate text or single character batches using any system font")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN-simple.png"
@@ -30,7 +30,7 @@ Generate text or single character batches using any system font
 # STEREOGRAM 📻
 Make a magic eye stereograms.
 
-![STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix-examples/blob/master/STEREOGRAM/STEREOGRAM.png "Make a magic eye stereograms")
+![STEREOGRAM](https://github.com/Amorano/Jovimetrix-examples/blob/master/STEREOGRAM/STEREOGRAM.png "Make a magic eye stereograms")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOGRAM/STEREOGRAM-simple.png"
@@ -39,7 +39,7 @@ Make a magic eye stereograms.
 # STEREOSCOPIC (JOV) 🕶️
 Anaglyph style images
 
-![STEREOSCOPIC 🕶️](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC.png "Anaglyph style images")
+![STEREOSCOPIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC.png "Anaglyph style images")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC-simple.png"
