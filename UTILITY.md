@@ -45,11 +45,3 @@ Make, merge, splice or split a batch or list
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_array-simple.png"
   alt="Make, merge, splice or split a batch or list" />
-
-# 😵 SWAP
-Swap vector positions within a vector or with another vector input
-
-![😵 SWAP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_swap.png "Swap vector positions within a vector or with another vector input")
-<img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_swap-simple.png"
-  alt="Swap vector positions within a vector or with another vector input" />
