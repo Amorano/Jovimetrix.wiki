@@ -39,8 +39,8 @@ Make a magic eye stereograms.
 # STEREOSCOPIC (JOV) 🕶️
 Anaglyph style images
 
-![GLSL 🍩](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/GLSL%20🍩/GLSL.png "GLSL Shader support")
+![STEREOSCOPIC 🕶️](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC .png "Anaglyph style images")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/GLSL%20🍩/GLSL-simple.png"
-  alt="GLSL Shader support" />
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC-simple.png"
+  alt="Anaglyph style images" />
