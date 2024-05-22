@@ -30,16 +30,16 @@ Generate text or single character batches using any system font
 # STEREOGRAM 📻
 Make a magic eye stereograms.
 
-![STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix-examples/blob/master/STEREOGRAM%20📻/STEREOGRAM.png "Make a magic eye stereograms")
+![STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix-examples/blob/master/STEREOGRAM/STEREOGRAM.png "Make a magic eye stereograms")
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOGRAM%20📻/STEREOGRAM-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOGRAM/STEREOGRAM-simple.png"
   alt="Make a magic eye stereograms" />
 
 # STEREOSCOPIC (JOV) 🕶️
 Anaglyph style images
 
-![STEREOSCOPIC 🕶️](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC .png "Anaglyph style images")
+![STEREOSCOPIC 🕶️](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC.png "Anaglyph style images")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC-simple.png"
