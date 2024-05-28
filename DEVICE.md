@@ -65,7 +65,7 @@ Broadcast ComfyUI Node outputs to custom webserver endpoint
 # 🎥 SPOUT WRITER
 Send image data to Spout endpoints
 
-![🎥 SPOUT WRITER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/SPOUT%WRITER/SPOUT%WRITER.png "Send image data to Spout endpoints")
+![🎥 SPOUT WRITER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/SPOUT%20WRITER/SPOUT%20WRITER.png "Send image data to Spout endpoints")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_spout_writer-simple.png"
