@@ -56,7 +56,7 @@ Connect system media devices and remote streams into ComfyUI workflows
 # 🎞️ STREAM WRITER
 Broadcast ComfyUI Node outputs to custom webserver endpoint
 
-![🎞️ STREAM WRITER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/stream%20writer/stream%20writer.png "Broadcast ComfyUI Node outputs to custom webserver endpoint")
+![🎞️ STREAM WRITER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/STREAM%20WRITER/STREAM%20WRITER.png "Broadcast ComfyUI Node outputs to custom webserver endpoint")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_stream_writer-simple.png"
