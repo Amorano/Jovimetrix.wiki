@@ -3,7 +3,7 @@ Load images from system cameras, monitors and URL resources.
 # 🎹 MIDI READER
 Capture a MIDI port and pass controls through to Comfy
 
-![🎹 MIDI READER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/MIDI%20reader/MIDI%20READER.png "Capture a MIDI port and pass controls through to Comfy")
+![🎹 MIDI READER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/MIDI%20READER/MIDI%20READER.png "Capture a MIDI port and pass controls through to Comfy")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_midi_reader-simple.png"
@@ -12,7 +12,7 @@ Capture a MIDI port and pass controls through to Comfy
 # 🎛️ MIDI MESSAGE
 Expands a MIDI message into its values
 
-![🎛️ MIDI MESSAGE](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/MIDI%20message/MIDI%20MESSAGE.png "Expands a MIDI message into its values")
+![🎛️ MIDI MESSAGE](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/MIDI%20MESSAGE/MIDI%20MESSAGE.png "Expands a MIDI message into its values")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_midi_message-simple.png"
@@ -21,7 +21,7 @@ Expands a MIDI message into its values
 # ✳️ MIDI FILTER
 Filter MIDI messages by channel, message type or value
 
-![✳️ MIDI FILTER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/MIDI%20filter/MIDI%20FILTER.png "Filter MIDI messages by channel, message type or value")
+![✳️ MIDI FILTER](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/MIDI%20FILTER/MIDI%20FILTER.png "Filter MIDI messages by channel, message type or value")
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_midi_filter-simple.png"
