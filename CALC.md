@@ -13,7 +13,7 @@ Perform a Unary Operation on an input
 # 🌟 OP BINARY
 Perform a Binary Operation on two inputs
 
-![🌟 OP BINARY](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/OP%20BINARY/OP%20BINARY-simple.png "Perform a Binary Operation on two inputs")
+![🌟 OP BINARY](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/OP%20BINARY/OP%20BINARY.png "Perform a Binary Operation on two inputs")
 
 # 🔰 LERP
 Interpolate between two values with or without a smoothing
