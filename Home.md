@@ -7,15 +7,11 @@
 [GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl)|GLSL Shader support
 <img width=225/>|<img width=800/>
 
-[ADJUST](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#adjust) | &nbsp;
+[COMPOSE](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE) | &nbsp;
 ---|---
 [ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#%EF%B8%8F-adjust)|Blur, Sharpen, Emboss, Levels, HSV, Edge detection.
 [COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-color-match)|Project the colors of one image  onto another or use a pre-defined color target.
 [THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-threshold)|Clip an input based on a mid point value.
-<img width=225/>|<img width=800/>
-
-[COMPOSE](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE) | &nbsp;
----|---
 [TRANSFORM 🏝️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-transform)|Translate, Rotate, Scale, Tile, Mirror, Re-project and invert an input.
 [BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-blend)|Applies selected operation to 2 inputs with optional mask using a linear blend (alpha).
 [PIXEL SPLIT 💔](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-split)|Splits images into constituent R, G and B and A channels.
@@ -32,16 +28,8 @@
 [CALC OP UNARY 🎲](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-unary)|Perform a Unary Operation on an input.
 [CALC OP BINARY 🌟](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-binary)|Perform a Binary Operation on two inputs.
 [LERP 🔰](https://github.com/Amorano/Jovimetrix/wiki/CALC#-lerp)|Interpolate between two values with or without a smoothing.
-<img width=225/>|<img width=800/>
-
-[ANIMATE](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE) | &nbsp;
----|---
 [TICK ⏱](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-tick)|Periodic pulse exporting normalized, delta since last pulse and count.
 [WAVE GENERATOR 🌊](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-wave_generator)|Periodic and Non-Periodic Sinosodials.
-<img width=225/>|<img width=800/>
-
-[FLOW](https://github.com/Amorano/Jovimetrix/wiki/FLOW) | &nbsp;
----|---
 [COMPARISON 🕵🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-comparison)|Compare two inputs: A=B, A!=B, A>B, A>=B, A<B, A<=B
 [DELAY ✋🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-delay)|Delay traffic. Electrons on the data bus go round.
 [HOLD VALUE 🫴🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-hold-value)|When engaged will send the last value it had even with new values arriving.
@@ -57,11 +45,6 @@
 [STREAM WRITER🎞️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-stream-writer)|Broadcast ComfyUI Node outputs to custom webserver endpoint.
 <img width=225/>|<img width=800/>
 
-[AUDIO](https://github.com/Amorano/Jovimetrix/wiki/AUDIO) | &nbsp;
----|---
-[GRAPH WAVE▶ ılıılı](https://github.com/Amorano/Jovimetrix/wiki/AUDIO#-graph-wave)|Import and display audio linear waveform data.
-<img width=225/>|<img width=800/>
-
 [UTILITY](https://github.com/Amorano/Jovimetrix/wiki/UTILITY) | &nbsp;
 ---|---
 [VALUE GRAPH📈](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-value-graph)|Graphs historical execution run values
@@ -71,18 +54,4 @@
 [ROUTE🚌](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-re-route)|Pass all data because the default is broken on connection
 [EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-export)|Take your frames out static or animated (GIF)
 [IMAGE DIFF 📏](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-image_diff)|Explicitly show the differences between two images via self-similarity index
-<img width=225/>|<img width=800/>
-
-[GLSL](https://github.com/Amorano/Jovimetrix/wiki/GLSL) | &nbsp;
----|---
-[GLSL - GRAYSCALE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-grayscale)|Converts input to grayscale.
-[GLSL - NOISE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-noise)|Various noise functions
-[GLSL - PATTERN](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-pattern)|Pattern factory wip.
-[GLSL - POLYGON](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-polygon)|Make convex polygons
-[GLSL - MAP](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-map)|Re-project an image
-[GLSL - SELECT RANGE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-select-range)|Select a value range from an image for masking.
-[GLSL - MIRROR](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-mirror)|Mirror an input with an optional custom pivot.
-[GLSL - ROTATE](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-rotate)|Rotate an input.
-[GLSL - TILER](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-tiler)|A tiling utility wip.
-[GLSL - VFX](https://github.com/Amorano/Jovimetrix/wiki/GLSL#-glsl-vfx)|Various Video Effects.
 <img width=225/>|<img width=800/>
