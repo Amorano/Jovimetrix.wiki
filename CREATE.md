@@ -12,14 +12,14 @@ Set a single RGB value. Useful for masks, overlays and general filtering
 # GLSL 
 Converts input to grayscale
 
-![GLSL - GRAYSCALE](https://github.com/Amorano/Jovimetrix-examples/blob/master/glsl/glsl-grayscale.png)
+![GLSL](https://github.com/Amorano/Jovimetrix-examples/blob/master/blob/master/node/GLSL.png)
 
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/glsl/glsl-grayscale-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/blob/master/node/GLSL-simple.png"
   alt="" />
 
 # SHAPE GENERATOR ✨
-Generate polyhedra for masking or texture work
+Generate polyhedrons for masking or texture work
 
 ![SHAPE GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SHAPE%20GEN/SHAPE%20GEN.png "Generate images and masks in various polygonal shapes")
 
