@@ -1,57 +1,63 @@
-[CALC](https://github.com/Amorano/Jovimetrix/wiki/CALC) | &nbsp;
----|---
-[VALUE #️⃣](https://github.com/Amorano/Jovimetrix/wiki/CALC#%EF%B8%8F%E2%83%A3-value)|Create a value for most types; also universal constants.
-[CONVERT🧬](https://github.com/Amorano/Jovimetrix/wiki/CALC#-convert)|Convert INT, FLOAT, VEC*, STRING and BOOL.
-[CALC OP UNARY 🎲](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-unary)|Perform a Unary Operation on an input.
-[CALC OP BINARY 🌟](https://github.com/Amorano/Jovimetrix/wiki/CALC#-calc-op-binary)|Perform a Binary Operation on two inputs.
-[LERP 🔰](https://github.com/Amorano/Jovimetrix/wiki/CALC#-lerp)|Interpolate between two values with or without a smoothing.
-[TICK ⏱](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-tick)|Periodic pulse exporting normalized, delta since last pulse and count.
-[WAVE GENERATOR 🌊](https://github.com/Amorano/Jovimetrix/wiki/ANIMATE#-wave_generator)|Periodic and Non-Periodic Sinosodials.
-[COMPARISON 🕵🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-comparison)|Compare two inputs: A=B, A!=B, A>B, A>=B, A<B, A<=B
-[DELAY ✋🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-delay)|Delay traffic. Electrons on the data bus go round.
-[HOLD VALUE 🫴🏽](https://github.com/Amorano/Jovimetrix/wiki/FLOW#-hold-value)|When engaged will send the last value it had even with new values arriving.
-<img width=225/>|<img width=800/>
+## CALC
 
-[COMPOSE](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE) | &nbsp;
----|---
-[ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#%EF%B8%8F-adjust)|Blur, Sharpen, Emboss, Levels, HSV, Edge detection.
-[COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-color-match)|Project the colors of one image  onto another or use a pre-defined color target.
-[THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-threshold)|Clip an input based on a mid point value.
-[TRANSFORM 🏝️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-transform)|Translate, Rotate, Scale, Tile, Mirror, Re-project and invert an input.
-[BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-blend)|Applies selected operation to 2 inputs with optional mask using a linear blend (alpha).
-[PIXEL SPLIT 💔](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-split)|Splits images into constituent R, G and B and A channels.
-[PIXEL MERGE 🫂](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-merge)|Combine 3 or 4 inputs into a single image
-[STACK ➕](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-stack)|Union multiple latents horizontal, vertical or in a grid.
-[CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-crop)|Clip away sections of an image and backfill with optional color matte.
-[COLOR THEORY 🛞](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory)|Generate Complimentary, Triadic and Tetradic color sets.
-<img width=225/>|<img width=800/>
+| Node | Description |
+|------|-------------|
 
-[CREATE](https://github.com/Amorano/Jovimetrix/wiki/CREATE#create) | &nbsp;
----|---
-[CONSTANT 🟪](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-constant)|Create a single RGBA block of color. Useful for masks, overlays and general filtering.
-[SHAPE GENERATOR ✨](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-shape-generator)|Generate polyhedra for masking or texture work.
-[TEXT GENERATOR 📝](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-text-generator)|Uses any system font with auto-fit or manual placement.
-[STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram)|Make a magic eye stereograms.
-[GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl)|GLSL Shader support
-<img width=225/>|<img width=800/>
+| [CALC OP BINARY 🌟](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-binary) | Perform a Binary Operation on two inputs. |
+| [CALC OP UNARY 🎲](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-unary) | Perform a Unary Operation on an input. |
+| [COMPARISON 🕵🏽](https://github.com/Amorano/Jovimetrix/wiki/CALC#-comparison) | Compare two inputs: A=B, A!=B, A>B, A>=B, A<B, A<=B. |
+| [DELAY ✋🏽](https://github.com/Amorano/Jovimetrix/wiki/CALC#-delay) | Delay traffic. Electrons on the data bus go round. |
+| [LERP 🔰](https://github.com/Amorano/Jovimetrix/wiki/CALC#-lerp) | Interpolate between two values with or without a smoothing. |
+| [SWIZZLE 😵](https://github.com/Amorano/Jovimetrix/wiki/CALC#-swizzle) | Interpolate between two values with or without a smoothing. |
+| [TICK ⏱](https://github.com/Amorano/Jovimetrix/wiki/CALC#-tick) | Periodic pulse exporting normalized, delta since last pulse and count. |
+| [VALUE #️⃣](https://github.com/Amorano/Jovimetrix/wiki/CALC#-value) | Create a value for most types; also universal constants. |
 
-[DEVICE](https://github.com/Amorano/Jovimetrix/wiki/DEVICE) | &nbsp;
----|---
-[MIDI READER🎹](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-reader)|Capture MIDI devices and pass the data into Comfy.
-[MIDI MESSAGE🎛️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-message)|Expands a MIDI message into its values.
-[MIDI FILTER ✳️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter)|Filter MIDI messages by channel, message type or value.
-[MIDI FILTER EZ ❇️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter-ez)|Filter MIDI messages by channel, message type or value.
-[STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader)|Connect system media devices and remote streams into ComfyUI workflows.
-[STREAM WRITER🎞️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-stream-writer)|Broadcast ComfyUI Node outputs to custom webserver endpoint.
-<img width=225/>|<img width=800/>
+## COMPOSE
 
-[UTILITY](https://github.com/Amorano/Jovimetrix/wiki/UTILITY) | &nbsp;
----|---
-[VALUE GRAPH📈](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-value-graph)|Graphs historical execution run values
-[AKASHIC📓](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-akashic)|Display the top level attributes of an output
-[QUEUE🗃](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-queue)|Cycle lists of images files or strings for node inputs.
-[SELECT🤏🏽](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-select)|Select an item from a user explicit list of inputs.
-[ROUTE🚌](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-re-route)|Pass all data because the default is broken on connection
-[EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-export)|Take your frames out static or animated (GIF)
-[IMAGE DIFF 📏](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-image_diff)|Explicitly show the differences between two images via self-similarity index
-<img width=225/>|<img width=800/>
+| Node | Description |
+|------|-------------|
+| [ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#%EF%B8%8F-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
+| [BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
+| [COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-color-match) | Project the colors of one image onto another or use a pre-defined color target. |
+| [COLOR THEORY 🛞](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory) | Generate Complimentary, Triadic and Tetradic color sets. |
+| [CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-crop) | Clip away sections of an image and backfill with optional color matte. |
+| [PIXEL MERGE 🫂](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-merge) | Combine 3 or 4 inputs into a single image. |
+| [PIXEL SPLIT 💔](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-split) | Splits images into constituent R, G, B, and A channels. |
+| [STACK ➕](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-stack) | Union multiple latents horizontal, vertical, or in a grid. |
+| [THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-threshold) | Clip an input based on a midpoint value. |
+| [TRANSFORM 🏝️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-transform) | Translate, Rotate, Scale, Tile, Mirror, Re-project and invert an input. |
+
+## CREATE
+
+| Node | Description |
+|------|-------------|
+| [🟪 CONSTANT](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-constant) | Create a single RGBA block of color. Useful for masks, overlays, and general filtering. |
+| [🍩 GLSL](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl) | GLSL Shader support. |
+| [ ✨SHAPE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-shape-generator) | Generate polyhedrons for masking or texture work. |
+| [📻 STEREOGRAM](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram) | Generates false perception 3D images from 2D input aka magic eye stereograms. |
+| [🕶️ STEREOSCOPIC](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram) | Simulates depth perception in images. |
+| [📝 TEXT GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-text-generator) | Uses any system font with auto-fit or manual placement. |
+| [🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CALC-wave_generator) | Periodic and Non-Periodic Sinosodials. |
+
+## DEVICE
+
+| Node | Description |
+|------|-------------|
+| [MIDI FILTER EZ ❇️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter-ez) | Filter MIDI messages by channel, message type or value. |
+| [MIDI FILTER ✳️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter) | Filter MIDI messages by channel, message type or value. |
+| [MIDI MESSAGE 🎛️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-message) | Expands a MIDI message into its values. |
+| [MIDI READER 🎹](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-reader) | Capture MIDI devices and pass the data into Comfy. |
+| [STREAM READER 📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) | Connect system media devices and remote streams into ComfyUI workflows. |
+| [STREAM WRITER 🎞️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-stream-writer) | Broadcast ComfyUI Node outputs to custom webserver endpoint. |
+
+## UTILITY
+
+| Node | Description |
+|------|-------------|
+| [AKASHIC 📓](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-akashic) | Display the top-level attributes of an output. |
+| [EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-export) | Take your frames out static or animated (GIF). |
+| [IMAGE DIFF 📏](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-image_diff) | Explicitly show the differences between two images via self-similarity index. |
+| [QUEUE 🗃](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-queue) | Cycle lists of images files or strings for node inputs. |
+| [ROUTE 🚌](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-re-route) | Pass all data because the default is broken on connection. |
+| [SELECT 🤏🏽](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-select) | Select an item from a user explicit list of inputs. |
+| [VALUE GRAPH 📈](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-value-graph) | Graphs historical execution run values. |
