@@ -27,15 +27,6 @@ Generate polyhedrons for masking or texture work
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SHAPE%20GEN/SHAPE%20GEN-simple.png"
   alt="Generate images and masks in various polygonal shapes"/>
 
-# TEXT GENERATOR 📝
-Generate text or single character batches using any system font
-
-![TEXT GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN.png "Generate text or single character batches using any system font")
-
-<img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN-simple.png"
-  alt="Generate text or single character batches using any system font"/>
-
 # STEREOGRAM 📻
 Make a magic eye stereograms.
 
@@ -54,6 +45,14 @@ Anaglyph style images
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC-simple.png"
   alt="Anaglyph style images" />
 
+# TEXT GENERATOR 📝
+Generate text or single character batches using any system font
+
+![TEXT GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN.png "Generate text or single character batches using any system font")
+
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN-simple.png"
+  alt="Generate text or single character batches using any system font"/>
 
 # 🎶 WAVE GRAPH
 Display an audio file as a linear waveform along with the linear wave data
