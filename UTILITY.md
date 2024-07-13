@@ -1,10 +1,10 @@
 # 📓 AKASHIC
 Visualize data. It accepts various types of data, including images, text, and other types. If no input is provided, it returns an empty result. The output consists of a dictionary containing UI-related information, such as base64-encoded images and text representations of the input data.
 
-![📓 AKASHIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/AKASHIC/AKASHIC.png "Display the top level attributes of an output")
+![📓 AKASHIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/AKASHIC/AKASHIC.png "Visualize data.")
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/akashic/AKASHIC-simple.png"
-  alt="Display the top level attributes of an output" />
+  alt="Visualize data." />
 
 # 📚 ARRAY
 Processes a batch of data based on the selected mode, such as merging, picking, slicing, random selection, or indexing. Allows for flipping the order of processed items and dividing the data into chunks.
