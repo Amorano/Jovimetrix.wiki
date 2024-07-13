@@ -18,8 +18,7 @@
 | [🕸️ ADJUST](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
 | [⚗️ BLEND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
 | [👁‍🗨 COLOR BLIND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-blind) | Simulate color blindness effects on images. |
-| [💞 COLOR MATCH](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Project the colors of one image onto another or use a predefined 
-color target. |
+| [💞 COLOR MATCH](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Project the colors of one image onto another or use a predefined color target. |
 | [🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory) | Generate complimentary, triadic and tetradic color sets. |
 | [✂️ CROP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-crop) | Clip away sections of an image and back-fill with optional color matte. |
 | [🤿 FILTER MASK](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-filter-mask) | Create masks based on specific color ranges within an image. |
