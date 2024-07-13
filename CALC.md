@@ -1,46 +1,46 @@
 Convert or perform mathematical operations on value types.
 
 # 🕵🏽 COMPARISON
-A=B, A!=B, A&gt;B, A>=B, A&lt;B, A<=B
+Evaluates two inputs (A and B) with a specified comparison operators and optional values for successful and failed comparisons. The node performs the specified operation element-wise between corresponding elements of A and B. If the comparison is successful for all elements, it returns the success value; otherwise, it returns the failure value. The node supports various comparison operators such as EQUAL, GREATER_THAN, LESS_THAN, AND, OR, IS, IN, etc.
 
-![🕵🏽 COMPARISON](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/COMPARISON/COMPARISON.png "A=B, A!=B, A&gt;B, A>=B, A&lt;B, A<=B")
+![🕵🏽 COMPARISON](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/COMPARISON/COMPARISON.png "Evaluates two inputs (A and B) with a specified comparison operators and optional values for successful and failed comparisons.")
 
 # ✋ DELAY
-Pause or hold outputs
+Introduce pauses in the workflow that accept an optional input to pass through and a timer parameter to specify the duration of the delay. If no timer is provided, it defaults to a maximum delay. During the delay, it periodically checks for messages to interrupt the delay. Once the delay is completed, it returns the input passed to it.
 
-![✋ DELAY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/DELAY/DELAY.png "Pause or hold outputs")
+![✋ DELAY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/DELAY/DELAY.png "Introduce pauses in the workflow that accept an optional input to pass through and a timer parameter to specify the duration of the delay.")
 
 # 🔰 LERP
-Interpolate between two values with or without a smoothing
+Calculate linear interpolation between two values or vectors based on a blending factor (alpha). The node accepts optional start (IN_A) and end (IN_B) points, a blending factor (FLOAT), and various input types for both start and end points, such as single values (X, Y), 2-value vectors (IN_A2, IN_B2), 3-value vectors (IN_A3, IN_B3), and 4-value vectors (IN_A4, IN_B4). Additionally, you can specify the easing function (EASE) and the desired output type (TYPE). It supports various easing functions for smoother transitions.
 
-![🔰 LERP](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/LERP/LERP.png "Interpolate between two values with or without a smoothing")
+![🔰 LERP](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/LERP/LERP.png "Calculate linear interpolation between two values or vectors based on a blending factor (alpha).")
 
 # 🎲 OP UNARY
-Perform a Unary Operation on an input
+Perform single function operations like absolute value, mean, median, mode, magnitude, normalization, maximum, or minimum on input values.
 
-![🎲 OP UNARY](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/OP%20UNARY/OP%20UNARY.png "Perform a Unary Operation on an input")
+![🎲 OP UNARY](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/OP%20UNARY/OP%20UNARY.png "Perform single function operations like absolute value, mean, median, mode, magnitude, normalization, maximum, or minimum on input values.")
 
 # 🌟 OP BINARY
-Perform a Binary Operation on two inputs
+Execute binary operations like addition, subtraction, multiplication, division, and bitwise operations on input values, supporting various data types and vector sizes.
 
-![🌟 OP BINARY](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/OP%20BINARY/OP%20BINARY.png "Perform a Binary Operation on two inputs")
+![🌟 OP BINARY](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/OP%20BINARY/OP%20BINARY.png "Execute binary operations like addition, subtraction, multiplication, division, and bitwise operations on input values, supporting various data types and vector sizes.")
 
 # 😵 SWIZZLE
-Swap vector positions within a vector or with another vector input
+Swap components between two vectors based on specified swizzle patterns and values. It provides flexibility in rearranging vector elements dynamically.
 
-![😵 SWIZZLE](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/SWAP/SWAP.png "Swap vector positions within a vector or with another vector input")
+![😵 SWIZZLE](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/SWIZZLE/SWIZZLE.png "Swap components between two vectors based on specified swizzle patterns and values. It provides flexibility in rearranging vector elements dynamically.")
 
 # 🕛 TICK
-Periodic pulse exporting normalized, delta since last pulse and count
+A timer and frame counter, emitting pulses or signals based on time intervals. It allows precise synchronization and control over animation sequences, with options to adjust FPS, BPM, and loop points. This node is useful for generating time-based events or driving animations with rhythmic precision.
 
-![🕛 TICK](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TICK/TICK.png "Periodic pulse exporting normalized, delta since last pulse and count")
+![🕛 TICK](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TICK/TICK.png "A timer and frame counter, emitting pulses or signals based on time intervals.")
 
 # 🧬 VALUE
-Create a value for most types; also universal constants
+Supplies raw or default values for various data types, supporting vector input with components for X, Y, Z, and W. It also provides a string input option.
 
-![🧬 VALUE](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/VALUE/VALUE.png "Create a value for most types; also universal constants")
+![🧬 VALUE](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/VALUE/VALUE.png "Supplies raw or default values for various data types, supporting vector input with components for X, Y, Z, and W.")
 
 # 🌊 WAVE GENERATOR
-Periodic and Non-Periodic Sinosodials
+Produce waveforms like sine, square, or sawtooth with adjustable frequency, amplitude, phase, and offset. It's handy for creating oscillating patterns or controlling animation dynamics. This node emits both continuous floating-point values and integer representations of the generated waves.
 
-![🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/WAVE%20GENERATOR/WAVE%20GENERATOR.png "Periodic and Non-Periodic Sinosodials")
+![🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/WAVE%20GEN/WAVE%20GEN.png "Produce waveforms like sine, square, or sawtooth with adjustable frequency, amplitude, phase, and offset.")
