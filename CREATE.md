@@ -18,7 +18,7 @@ Create n-sided polygons. These shapes can be customized by adjusting parameters 
 # 📻 STEREOGRAM
 Generates false perception 3D images from 2D input. Set tile divisions, noise, gamma, and shift parameters to control the stereogram's appearance.
 
-![STEREOGRAM](https://github.com/Amorano/Jovimetrix-examples/blob/master/STEREOGRAM/STEREOGRAM.png "Generates false perception 3D images from 2D input.")
+![STEREOGRAM](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOGRAM/STEREOGRAM.png "Generates false perception 3D images from 2D input.")
 
 # 🕶️ STEREOSCOPIC
 Simulates depth perception in images by generating stereoscopic views. It accepts an optional input image for color matte. Adjust baseline and focal length for customized depth effects.
