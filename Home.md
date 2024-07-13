@@ -59,10 +59,10 @@
 
 | Node | Description |
 |------|-------------|
-| [AKASHIC 📓](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-akashic) | Display the top-level attributes of an output. |
-| [EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-export) | Take your frames out static or animated (GIF). |
-| [IMAGE DIFF 📏](https://github.com/Amorano/Jovimetrix/wiki/IMAGE#-image_diff) | Explicitly show the differences between two images via self-similarity index. |
-| [QUEUE 🗃](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-queue) | Cycle lists of images files or strings for node inputs. |
-| [ROUTE 🚌](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-re-route) | Pass all data because the default is broken on connection. |
-| [SELECT 🤏🏽](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-select) | Select an item from a user explicit list of inputs. |
-| [VALUE GRAPH 📈](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-value-graph) | Graphs historical execution run values. |
+| [📓 AKASHIC](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-akashic) | Display the top-level attributes of an output. |
+| [📚 ARRAY](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-array) | Merging, pickle, slice, random select, or index data. |
+| [📽 EXPORT](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-export) | Take your frames out static or animated (GIF). |
+| [📈 GRAPH](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-graph) | Graphs historical execution run values. |
+| [🗃 QUEUE](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-queue) | Cycle lists of images files or strings for node inputs. |
+| [🚌 ROUTE](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-route) | Pass all data because the default is broken on connection. |
+| [💾 SAVE OUTPUT](https://github.com/Amorano/Jovimetrix/wiki/UTILITY#-save-output) | Save output image with metadata to any path. |
