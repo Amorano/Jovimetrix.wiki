@@ -31,6 +31,6 @@ Generates images containing text based on parameters such as font, size, alignme
 ![TEXT GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN.png "Generates images containing text based on parameters such as font, size, alignment, color, and position.")
 
 # 🎶 WAVE GRAPH
-The Wave Graph node visualizes audio waveforms as bars. Adjust parameters like the number of bars, bar thickness, and colors.
+Visualizes audio waveforms as bars. Adjust parameters like the number of bars, bar thickness, and colors.
 
 ![WAVE GRAPH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/WAVE%20GRAPH/WAVE%20GRAPH.png "The Wave Graph node visualizes audio waveforms as bars.")
