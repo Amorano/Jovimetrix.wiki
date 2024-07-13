@@ -23,41 +23,34 @@ Responsible for saving images or animations to disk. It supports various output 
   alt="Display the top level attributes of an output" />
 
 # 📈 GRAPH
-Graphs historical execution run values
+Visualize a series of data points over time. It accepts a dynamic number of values to graph and display, with options to reset the graph or specify the number of values. The output is an image displaying the graph, allowing users to analyze trends and patterns.
 
-![📈 VALUE GRAPH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_value_graph.png "Graphs historical execution run values")
+![📈 GRAPH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/graph/graph.png "Visualize a series of data points over time")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_value_graph-simple.png"
-  alt="Graphs historical execution run values" />
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/graph/graph-simple.png"
+  alt="Visualize a series of data points over time" />
 
 # 🗃 QUEUE
-Cycle lists of images files or strings for node inputs
+Manage a queue of items, such as file paths or data. It supports various formats including images, videos, text files, and JSON files. Users can specify the current index for the queue item, enable pausing the queue, or reset it back to the first index. The node outputs the current item in the queue, the entire queue, the current index, and the total number of items in the queue.
 
-![🗃 QUEUE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_queue.png "Cycle lists of images files or strings for node inputs")
+![🗃 QUEUE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/queue/queue.png "Manage a queue of items, such as file paths or data.")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_queue-simple.png"
-  alt="Cycle lists of images files or strings for node inputs" />
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/queue/queue-simple.png"
+  alt="Manage a queue of items, such as file paths or data" />
 
-# 📽 EXPORT
-Pass all data because the default is broken on connection
+# 🚌 ROUTE
+Routes the input data from the optional input ports to the output port, preserving the order of inputs. The `PASS_IN` optional input is directly passed through to the output, while other optional inputs are collected and returned as tuples, preserving the order of insertion.
 
-![📽 EXPORT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_export.png "Take your frames out static or animated (GIF)")
+![🚌 ROUTE](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/route/route.png "Routes the input data from the optional input ports to the output port, preserving the order of inputs.")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_export-simple.png"
-  alt="Take your frames out static or animated (GIF)" />
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/route/route-simple.png"
+  alt="Routes the input data from the optional input ports to the output port, preserving the order of inputs." />
 
-# 📏 IMAGE DIFF
-Explicitly show the differences between two images via self-similarity index
+# 💾 SAVE OUTPUT
+Save the output image along with its metadata to the specified path. Supports saving additional user metadata and prompt information.
 
-![📏 IMAGE DIFF](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_image_diff.png "Explicitly show the differences between two images via self-similarity index.")
+![💾 SAVE OUTPUT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/save/save.png "Save the output image along with its metadata to the specified path.")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_image_diff-simple.png"
-  alt="Explicitly show the differences between two images via self-similarity index." />
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/save/save-simple.png"
+  alt="Save the output image along with its metadata to the specified path." />
 
-# 📚 ARRAY
-Make, merge, splice or split a batch or list
-
-![📚 ARRAY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_array.png "Make, merge, splice or split a batch or list")
-<img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_array-simple.png"
-  alt="Make, merge, splice or split a batch or list" />
