@@ -10,7 +10,7 @@
 | [😵 SWIZZLE](https://github.com/Amorano/Jovimetrix/wiki/CALC#-swizzle) | Interpolate between two values with or without a smoothing. |
 | [⏱ TICK](https://github.com/Amorano/Jovimetrix/wiki/CALC#-tick) | Periodic pulse exporting normalized, delta since last pulse and count. |
 | [🧬 VALUE](https://github.com/Amorano/Jovimetrix/wiki/CALC#-value) | Create a value for most types; also universal constants. |
-| [🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-wave-generator) | Periodic and Non-Periodic Sinosodials. |
+| [🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CALC#-wave-generator) | Periodic and Non-Periodic Sinosodials. |
 
 ## COMPOSE
 
@@ -42,7 +42,7 @@
 | [📻 STEREOGRAM](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram) | Generates false perception 3D images from 2D input aka magic eye stereograms. |
 | [🕶️ STEREOSCOPIC](https://github.com/Amorano/Jovimetrix/wiki/CREATE#%EF%B8%8F-stereoscopic) | Simulates depth perception in images. |
 | [📝 TEXT GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-text-generator) | Uses any system font with auto-fit or manual placement. |
-| [🎶 WAVE GRAPH](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-wave-graph) | visualizes audio waveforms as bars. |
+| [🎶 WAVE GRAPH](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-wave-graph) | Visualizes audio waveforms as bars. |
 
 ## DEVICE
 
