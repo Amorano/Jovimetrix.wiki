@@ -9,6 +9,15 @@ Set a single RGB value. Useful for masks, overlays and general filtering
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT/CONSTANT-simple.png"
   alt="constant color node for when you need a block of color"/>
 
+# GLSL 
+Converts input to grayscale
+
+![GLSL - GRAYSCALE](https://github.com/Amorano/Jovimetrix-examples/blob/master/glsl/glsl-grayscale.png)
+
+<img style="display: block; width: 256px;"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/glsl/glsl-grayscale-simple.png"
+  alt="" />
+
 # SHAPE GENERATOR ✨
 Generate polyhedra for masking or texture work
 
