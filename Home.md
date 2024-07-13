@@ -47,13 +47,13 @@
 
 | Node | Description |
 |------|-------------|
-| [❇️ MIDI FILTER EZ](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-filter-ez) | Filter MIDI messages by channel, message type or value. |
-| [✳️ MIDI FILTER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-filter) | Filter MIDI messages by channel, message type or value. |
-| [🎛️ MIDI MESSAGE](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-message) | Expands a MIDI message into its values. |
+| [✳️ MIDI FILTER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter) | Filter MIDI messages by channel, message type or value. |
+| [❇️ MIDI FILTER EZ](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter-ez) | Filter MIDI messages by channel, message type or value. |
+| [🎛️ MIDI MESSAGE](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-message) | Expands a MIDI message into its values. |
 | [🎹 MIDI READER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-reader) | Capture MIDI devices and pass the data into Comfy. |
 | [🎥 SPOUT WRITER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-spout-writer) | Sends frames to a specified Spout receiver application for real-time video sharing. |
 | [📺 STREAM READER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) | Connect system media devices and remote streams into ComfyUI workflows. |
-| [🎞️ STREAM WRITER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-writer) | Broadcast ComfyUI Node outputs to custom webserver endpoint. |
+| [🎞️ STREAM WRITER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-stream-writer) | Broadcast ComfyUI Node outputs to custom webserver endpoint. |
 
 ## UTILITY
 
