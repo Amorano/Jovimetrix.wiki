@@ -2,11 +2,11 @@
 
 | Node | Description |
 |------|-------------|
-| [🌟 CALC OP BINARY](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-binary) | Perform a Binary Operation on two inputs. |
-| [🎲 CALC OP UNARY](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-unary) | Perform a Unary Operation on an input. |
 | [🕵🏽 COMPARISON](https://github.com/Amorano/Jovimetrix/wiki/CALC#-comparison) | Compare two inputs: A=B, A!=B, A>B, A>=B, A<B, A<=B. |
 | [✋🏽 DELAY](https://github.com/Amorano/Jovimetrix/wiki/CALC#-delay) | Delay traffic. Electrons on the data bus go round. |
 | [🔰 LERP](https://github.com/Amorano/Jovimetrix/wiki/CALC#-lerp) | Interpolate between two values with or without a smoothing. |
+| [🌟 OP BINARY](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-binary) | Perform a Binary Operation on two inputs. |
+| [🎲 OP UNARY](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-unary) | Perform a Unary Operation on an input. |
 | [😵 SWIZZLE](https://github.com/Amorano/Jovimetrix/wiki/CALC#-swizzle) | Interpolate between two values with or without a smoothing. |
 | [⏱ TICK](https://github.com/Amorano/Jovimetrix/wiki/CALC#-tick) | Periodic pulse exporting normalized, delta since last pulse and count. |
 | [🧬 VALUE](https://github.com/Amorano/Jovimetrix/wiki/CALC#-value) | Create a value for most types; also universal constants. |
