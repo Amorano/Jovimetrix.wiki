@@ -16,14 +16,14 @@
 
 | Node | Description |
 |------|-------------|
-| [🕸️ ADJUST](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
-| [⚗️ BLEND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
+| [🕸️ ADJUST](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
+| [⚗️ BLEND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
 | [👁‍🗨 COLOR BLIND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-blind) | Simulate color blindness effects on images. |
 | [💞 COLOR MATCH](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Project the colors of one image onto another or use a predefined color target. |
 | [🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory) | Generate complimentary, triadic and tetradic color sets. |
-| [✂️ CROP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-crop) | Clip away sections of an image and back-fill with optional color matte. |
+| [✂️ CROP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-crop) | Clip away sections of an image and back-fill with optional color matte. |
 | [🤿 FILTER MASK](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-filter-mask) | Create masks based on specific color ranges within an image. |
-| [⬇️ FLATTEN](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-flatten) | Combine multiple input images into a single image by summing their pixel values. |
+| [⬇️ FLATTEN](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-flatten) | Combine multiple input images into a single image by summing their pixel values. |
 | [🇲🇺 GRADIENT MAP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Remaps gradient to the input image. |
 | [🫂 PIXEL MERGE](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-merge) | Combine 3 or 4 inputs into a single image. |
 | [💔 PIXEL SPLIT](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-split) | Splits images into constituent R, G, B, and A channels. |
