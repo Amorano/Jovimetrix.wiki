@@ -23,12 +23,12 @@ Adjust the color scheme of one image to match another with the Color Match Node.
 # 🛞 COLOR THEORY
 Apply various color harmony schemes to an input image using the Color Theory Node, generating multiple color variants based on the selected scheme. Supported schemes include complimentary, analogous, triadic, tetradic, and more. Users can customize the angle of separation for color calculations, offering flexibility in color manipulation and exploration of different color palettes.
 
-![🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node/COLOR%20THEORY/COLOR%20THEORY.png "Apply various color harmony schemes to an input image using the Color Theory Node, generating multiple color variants based on the selected scheme. ")
+![🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/COLOR%20THEORY/COLOR%20THEORY.png "Apply various color harmony schemes to an input image using the Color Theory Node, generating multiple color variants based on the selected scheme. ")
 
 # ✂️ CROP
-Clip away sections of an image and back-fill the matte
+Extract a portion of an input image or resize it. It supports various cropping modes, including center cropping, custom XY cropping, and free-form polygonal cropping. This node is useful for preparing image data for specific tasks or extracting regions of interest.
 
-![✂️ CROP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_crop.png "Clip away sections of an image and back-fill the matte")
+![✂️ CROP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CROP/CROP.png "Extract a portion of an input image or resize it.")
 
 # 🤿 FILTER MASK
 The Filter Mask node allows you to create masks based on color ranges within an image, ideal for selective filtering and masking tasks. You can specify the color range using start and end values along with an optional fuzziness factor to adjust the range. This node provides flexibility in defining precise color-based masks for various image processing applications.
@@ -36,41 +36,41 @@ The Filter Mask node allows you to create masks based on color ranges within an 
 ![🤿 FILTER MASK](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/FILTER%20MASK/FILTER%20MASK.png "Create masks based on color ranges within an image")
 
 # ⬇️ FLATTEN
-Combines multiple inputs into a single block of pixels
+Combine multiple input images into a single image by summing their pixel values. This operation is useful for merging multiple layers or images into one composite image, such as combining different elements of a design or merging masks. Users can specify the blending mode and interpolation method to control how the images are combined. Additionally, a matte can be applied to adjust the transparency of the final composite image.
 
-![⬇️ FLATTEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/FLATTEN/FLATTEN.png "Combines multiple inputs into a single block of pixels")
+![⬇️ FLATTEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/FLATTEN/FLATTEN.png "Combine multiple input images into a single image by summing their pixel values.")
 
 # 🇲🇺 GRADIENT MAP
-Combines multiple inputs into a single block of pixels
+Remaps an input image using a gradient lookup table (LUT) to allow precise control over color mapping by applying the gradient to the input image. The gradient image will be translated into a single row lookup table. This node is useful for artistic effects, color grading, and mapping specific color ranges to achieve desired visual effects.
 
-![🇲🇺 GRADIENT MAP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/GRADIENT%20MAP/GRADIENT%20MAP.png "Combines multiple inputs into a single block of pixels")
+![🇲🇺 GRADIENT MAP](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/GRADIENT%20MAP/GRADIENT%20MAP.png "Remaps an input image using a gradient lookup table (LUT) to allow precise control over color mapping by applying the gradient to the input image.")
 
 # 🫱🏿‍🫲🏼 PIXEL MERGE
-Combines multiple inputs into a single block of pixels
+Combines individual color channels (red, green, blue) along with an optional mask channel to create a composite image. This node is useful for merging separate color components into a single image for visualization or further processing.
 
-![🫱🏿‍🫲🏼 Pixel Merge](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/PIXEL%20MERGE/PIXEL%20MERGE.png "Combines multiple inputs into a single block of pixels")
+![🫱🏿‍🫲🏼 Pixel Merge](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/PIXEL%20MERGE/PIXEL%20MERGE.png "Combines individual color channels (red, green, blue) along with an optional mask channel to create a composite image.")
 
 # 💔 PIXEL SPLIT
-Splits pixel blocks into it's constituent R, G and B channels
+Takes an input image and splits it into its individual color channels (red, green, blue), along with a mask channel. This node is useful for separating different color components of an image for further processing or analysis.
 
-![💔 PIXEL SPLIT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/PIXEL%20SPLIT/PIXEL%20SPLIT.png "Splits pixel blocks into it's constituent R, G and B channels")
+![💔 PIXEL SPLIT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/PIXEL%20SPLIT/PIXEL%20SPLIT.png "Takes an input image and splits it into its individual color channels (red, green, blue), along with a mask channel.")
 
 # 🔃 PIXEL SWAP
-Swap inputs of one image with another or fill its channels with solids
+Swap pixel values between two input images based on specified channel swizzle operations. Options include pixel inputs, swap operations for red, green, blue, and alpha channels, and constant values for each channel. The swap operations allow for flexible pixel manipulation by determining the source of each channel in the output image, whether it be from the first image, the second image, or a constant value.
 
-![🔃 Pixel Swap](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_pixel_swap.png "Swap inputs of one image with another or fill its channels with solids")
+![🔃 Pixel Swap](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/PIXEL%20SWAP/PIXEL%20SWAP.png "Swap pixel values between two input images based on specified channel swizzle operations.")
 
 # ➕ STACK
-Combine two inputs into a new image, side by side, top-down or in a grid
+Merge multiple input images into a single composite image by stacking them along a specified axis. Options include axis, stride, scaling mode, width and height, interpolation method, and matte color. The axis parameter allows for horizontal, vertical, or grid stacking of images, while stride controls the spacing between them.
 
-![➕ STACK](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_stack.png "Combine two inputs into a new image, side by side, top-down or in a grid")
+![➕ STACK](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STACK/STACK.png "Merge multiple input images into a single composite image by stacking them along a specified axis.")
 
 # 📉 THRESHOLD
-Clip an input based on a mid point value
+Define a range and apply it to an image for segmentation and feature extraction. Choose from various threshold modes, such as binary and adaptive, and adjust the threshold value and block size to suit your needs. You can also invert the resulting mask if necessary. This node is versatile for a variety of image processing tasks.
 
-![📉 THRESHOLD](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/THRESHOLD/THRESHOLD.png "Clip an input based on a mid point value")
+![📉 THRESHOLD](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/THRESHOLD/THRESHOLD.png "Define a range and apply it to an image for segmentation and feature extraction.")
 
 # 🌱 TRANSFORM
-Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the edges
+Apply various geometric transformations to images, including translation, rotation, scaling, mirroring, tiling and perspective projection. It offers extensive control over image manipulation to achieve desired visual effects.
 
-![🌱 TRANSFORM](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_transform.png "Translate, Rotate, and Scale an input. Options allow for CROP or WRAPing of the edges")
+![🌱 TRANSFORM](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TRANSFORM/TRANSFORM.png "Apply various geometric transformations to images, including translation, rotation, scaling, mirroring, tiling and perspective projection.")
