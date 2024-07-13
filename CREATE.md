@@ -9,10 +9,10 @@ Set a single RGB value. Useful for masks, overlays and general filtering
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT/CONSTANT-simple.png"
   alt="constant color node for when you need a block of color"/>
 
-# GLSL 
+# GLSL 🍩
 Converts input to grayscale
 
-![GLSL](https://github.com/Amorano/Jovimetrix-examples/blob/master/blob/master/node/GLSL.png)
+![GLSL 🍩](https://github.com/Amorano/Jovimetrix-examples/blob/master/blob/master/node/GLSL.png)
 
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/blob/master/node/GLSL-simple.png"
