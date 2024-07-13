@@ -15,13 +15,13 @@
 
 | Node | Description |
 |------|-------------|
-| [🕸️ ADJUST](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
-| [⚗️ BLEND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
+| [🕸️ ADJUST](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
+| [⚗️ BLEND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
 | [👁‍🗨 COLOR BLIND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-blind) | Simulate color blindness effects on images. |
-| [💞 COLOR MATCH](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Project the colors of one image onto another or use a pre-defined 
+| [💞 COLOR MATCH](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Project the colors of one image onto another or use a predefined 
 color target. |
-| [🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory) | Generate Complimentary, Triadic and Tetradic color sets. |
-| [✂️ CROP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-crop) | Clip away sections of an image and backfill with optional color matte. |
+| [🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory) | Generate complimentary, triadic and tetradic color sets. |
+| [✂️ CROP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-crop) | Clip away sections of an image and back-fill with optional color matte. |
 | [🤿 FILTER MASK](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-filter-mask) | Create masks based on specific color ranges within an image. |
 | [⬇️ FLATTEN](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-flatten) | Combine multiple input images into a single image by summing their pixel values. |
 | [🇲🇺 GRADIENT MAP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Remaps gradient to the input image. |
@@ -48,12 +48,13 @@ color target. |
 
 | Node | Description |
 |------|-------------|
-| [MIDI FILTER EZ ❇️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter-ez) | Filter MIDI messages by channel, message type or value. |
-| [MIDI FILTER ✳️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-filter) | Filter MIDI messages by channel, message type or value. |
-| [MIDI MESSAGE 🎛️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-midi-message) | Expands a MIDI message into its values. |
-| [MIDI READER 🎹](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-reader) | Capture MIDI devices and pass the data into Comfy. |
-| [STREAM READER 📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) | Connect system media devices and remote streams into ComfyUI workflows. |
-| [STREAM WRITER 🎞️](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#%EF%B8%8F-stream-writer) | Broadcast ComfyUI Node outputs to custom webserver endpoint. |
+| [❇️ MIDI FILTER EZ](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-filter-ez) | Filter MIDI messages by channel, message type or value. |
+| [✳️ MIDI FILTER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-filter) | Filter MIDI messages by channel, message type or value. |
+| [🎛️ MIDI MESSAGE](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-message) | Expands a MIDI message into its values. |
+| [🎹 MIDI READER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-midi-reader) | Capture MIDI devices and pass the data into Comfy. |
+| [🎥 SPOUT WRITER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-spout-writer) | Sends frames to a specified Spout receiver application for real-time video sharing. |
+| [📺 STREAM READER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) | Connect system media devices and remote streams into ComfyUI workflows. |
+| [🎞️ STREAM WRITER](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-writer) | Broadcast ComfyUI Node outputs to custom webserver endpoint. |
 
 ## UTILITY
 
