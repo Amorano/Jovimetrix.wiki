@@ -8,7 +8,7 @@ Generate a constant image or mask of a specified size and color. It can be used 
 # 🍩 GLSL
 Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate images or apply effects. GLSL is a high-level shading language used for graphics programming, particularly in the context of rendering images or animations. This node allows for real-time rendering of shader effects, providing flexibility and creative control over image processing pipelines. It takes advantage of GPU acceleration for efficient computation, enabling the rapid generation of complex visual effects.
 
-![GLSL](https://github.com/Amorano/Jovimetrix-examples/blob/master/blob/master/node/GLSL/GLSL.png "Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate images or apply effects.")
+![GLSL](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/GLSL/GLSL.png "Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate images or apply effects.")
 
 # ✨ SHAPE GENERATOR 
 Create n-sided polygons. These shapes can be customized by adjusting parameters such as size, color, position, rotation angle, and edge blur. The node provides options to specify the shape type, the number of sides for polygons, the RGBA color value for the main shape, and the RGBA color value for the background. Additionally, you can control the width and height of the output images, the position offset, and the amount of edge blur applied to the shapes.
