@@ -70,12 +70,3 @@ Send image data to Spout endpoints
 <img style="display: block; width: 256px;"
   src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_spout_writer-simple.png"
   alt="Send image data to Spout endpoints" />
-
-# 📺 AUDIO DEVICE
-Stream from System audio devices into ComfyUI workflows
-
-![📺 AUDIO DEVICE](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/AUDIO%20DEVICE/AUDIO%20DEVICE.png "Stream from System audio devices into ComfyUI workflows")
-
-<img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/simple/node_audio_device-simple.png"
-  alt="Stream from System audio devices into ComfyUI workflows" />
