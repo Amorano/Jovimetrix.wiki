@@ -2,7 +2,6 @@
 
 | Node | Description |
 |------|-------------|
-
 | [🌟 CALC OP BINARY](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-binary) | Perform a Binary Operation on two inputs. |
 | [🎲 CALC OP UNARY](https://github.com/Amorano/Jovimetrix/wiki/CALC#-op-unary) | Perform a Unary Operation on an input. |
 | [🕵🏽 COMPARISON](https://github.com/Amorano/Jovimetrix/wiki/CALC#-comparison) | Compare two inputs: A=B, A!=B, A>B, A>=B, A<B, A<=B. |
