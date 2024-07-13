@@ -15,16 +15,22 @@
 
 | Node | Description |
 |------|-------------|
-| [ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#%EF%B8%8F-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
-| [BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
-| [COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-color-match) | Project the colors of one image onto another or use a pre-defined color target. |
-| [COLOR THEORY 🛞](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory) | Generate Complimentary, Triadic and Tetradic color sets. |
-| [CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#%EF%B8%8F-crop) | Clip away sections of an image and backfill with optional color matte. |
-| [PIXEL MERGE 🫂](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-merge) | Combine 3 or 4 inputs into a single image. |
-| [PIXEL SPLIT 💔](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-split) | Splits images into constituent R, G, B, and A channels. |
-| [STACK ➕](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-stack) | Union multiple latents horizontal, vertical, or in a grid. |
-| [THRESHOLD 📉](https://github.com/Amorano/Jovimetrix/wiki/ADJUST#-threshold) | Clip an input based on a midpoint value. |
-| [TRANSFORM 🏝️](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-transform) | Translate, Rotate, Scale, Tile, Mirror, Re-project and invert an input. |
+| [🕸️ ADJUST](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE-adjust) | Blur, Sharpen, Emboss, Levels, HSV, Edge detection. |
+| [⚗️ BLEND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE-blend) | Applies selected operation to 2 inputs with optional mask using a linear blend (alpha). |
+| [👁‍🗨 COLOR BLIND](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-blind) | Simulate color blindness effects on images. |
+| [💞 COLOR MATCH](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Project the colors of one image onto another or use a pre-defined 
+color target. |
+| [🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-theory) | Generate Complimentary, Triadic and Tetradic color sets. |
+| [✂️ CROP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-crop) | Clip away sections of an image and backfill with optional color matte. |
+| [🤿 FILTER MASK](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-filter-mask) | Create masks based on specific color ranges within an image. |
+| [⬇️ FLATTEN](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-flatten) | Combine multiple input images into a single image by summing their pixel values. |
+| [🇲🇺 GRADIENT MAP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-color-match) | Remaps gradient to the input image. |
+| [🫂 PIXEL MERGE](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-merge) | Combine 3 or 4 inputs into a single image. |
+| [💔 PIXEL SPLIT](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-split) | Splits images into constituent R, G, B, and A channels. |
+| [🔃 PIXEL SWAP](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-pixel-swap) | Swap pixel values between images. |
+| [➕ STACK](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-stack) | Union multiple latents horizontal, vertical, or in a grid. |
+| [📉 THRESHOLD](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-threshold) | Clip an input based on a midpoint value. |
+| [🏝️ TRANSFORM](https://github.com/Amorano/Jovimetrix/wiki/COMPOSE#-transform) | Translate, Rotate, Scale, Tile, Mirror, Re-project and invert an input. |
 
 ## CREATE
 
@@ -32,11 +38,11 @@
 |------|-------------|
 | [🟪 CONSTANT](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-constant) | Create a single RGBA block of color. Useful for masks, overlays, and general filtering. |
 | [🍩 GLSL](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl) | GLSL Shader support. |
-| [ ✨SHAPE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-shape-generator) | Generate polyhedrons for masking or texture work. |
+| [✨SHAPE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-shape-generator) | Generate polyhedrons for masking or texture work. |
 | [📻 STEREOGRAM](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram) | Generates false perception 3D images from 2D input aka magic eye stereograms. |
-| [🕶️ STEREOSCOPIC](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram) | Simulates depth perception in images. |
+| [🕶️ STEREOSCOPIC](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereoscopic) | Simulates depth perception in images. |
 | [📝 TEXT GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-text-generator) | Uses any system font with auto-fit or manual placement. |
-| [🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CALC-wave_generator) | Periodic and Non-Periodic Sinosodials. |
+| [🌊 WAVE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-wave_generator) | Periodic and Non-Periodic Sinosodials. |
 
 ## DEVICE
 
