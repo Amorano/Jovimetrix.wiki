@@ -1,9 +1,9 @@
 These nodes enable the creation of diverse shapes, images, and masks with customizable parameters. They offer precise control over dimensions, colors, and effects. This ensures flexibility and accuracy in your image processing workflows.
 
-# CONSTANT 🟪
+# 🟪 CONSTANT
 Generate a constant image or mask of a specified size and color. It can be used to create solid color backgrounds or matte images for compositing with other visual elements. The node allows you to define the desired width and height of the output and specify the RGBA color value for the constant output. Additionally, you can input an optional image to use as a matte with the selected color.
 
-![CONSTANT 🟪](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT/CONSTANT.png "Generate a constant image or mask of a specified size and color.")
+![🟪 CONSTANT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT/CONSTANT.png "Generate a constant image or mask of a specified size and color.")
 
 # GLSL 🍩
 Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate images or apply effects. GLSL is a high-level shading language used for graphics programming, particularly in the context of rendering images or animations. This node allows for real-time rendering of shader effects, providing flexibility and creative control over image processing pipelines. It takes advantage of GPU acceleration for efficient computation, enabling the rapid generation of complex visual effects.
