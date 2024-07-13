@@ -1,31 +1,29 @@
-Arrange visual elements within a frame to create balance, harmony, and interest
-
-Manipulate pixels with effects
+These nodes provide advanced capabilities for arranging and manipulating visual elements within a frame, allowing for the creation of balanced and harmonious compositions. They enable precise pixel manipulation with various effects, including blending, color adjustments, filtering, and transformations. This suite of tools ensures creative control and flexibility in your image processing workflows.
 
 # 🕸️ ADJUST
-Blur, Sharpen and Emboss an input
+Enhance and modify images with various effects such as blurring, sharpening, color tweaks, and edge detection. Customize parameters like radius, value, and contrast, and use masks for selective effects. Advanced options include pixelation, quantization, and morphological operations like dilation and erosion. Handle transparency effortlessly to ensure seamless blending of effects. This node is ideal for simple adjustments and complex image transformations.
 
-![🕸️ ADJUST](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/ADJUST/ADJUST.png "Blur, Sharpen and Emboss an input")
+![🕸️ ADJUST](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/ADJUST/ADJUST.png "Enhance and modify images with various effects such as blurring, sharpening, color tweaks, and edge detection.")
 
 # ⚗️ BLEND
-Compose 2 inputs together with optional alpha mask along a linear blend
+Combine two input images using various blending modes, such as normal, screen, multiply, overlay, etc. It also supports alpha blending and masking to achieve complex compositing effects. This node is essential for creating layered compositions and adding visual richness to images.
 
-![⚗️ BLEND](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_blend.png "Compose 2 inputs together an alpha mask and linear blend scalar")
+![⚗️ BLEND](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/BLEND/BLEND.png "Combine two input images using various blending modes, such as normal, screen, multiply, overlay, etc.")
 
 # 👁‍🗨 COLOR BLIND
-Transform an image into specific color blind color space
+Simulate color blindness effects on images. You can select various types of color deficiencies, adjust the severity of the effect, and apply the simulation using different simulators. This node is ideal for accessibility testing and design adjustments, ensuring inclusivity in your visual content.
 
-![👁‍🗨 COLORBLIND](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/COLOR%20BLIND/COLOR%20BLIND.png "Transform an image into specific color blind color space")
+![👁‍🗨 COLORBLIND](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/COLOR%20BLIND/COLOR%20BLIND.png "Simulate color blindness effects on images.")
 
 # 💞 COLOR MATCH
-Color match based on a B input or template color maps
+Adjust the color scheme of one image to match another with the Color Match Node. Choose from various color matching modes, including LUT, Histogram, and Reinhard. You can specify options like color maps, the number of colors, and whether to flip or invert the images. This node allows for the creation of seamless and cohesive visuals, making it ideal for texture work or masking in motion graphics and design projects.
 
-![💞 COLOR MATCH](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/COLOR%20MATCH/COLOR%20MATCH.png "Color match based on a B input or template color maps")
+![💞 COLOR MATCH](https://raw.githubusercontent.com/Amorano/Jovimetrix-examples/master/node/COLOR%20MATCH/COLOR%20MATCH.png "Adjust the color scheme of one image to match another with the Color Match Node.")
 
 # 🛞 COLOR THEORY
-Generate Complimentary, Triadic and Tetradic color sets
+Apply various color harmony schemes to an input image using the Color Theory Node, generating multiple color variants based on the selected scheme. Supported schemes include complimentary, analogous, triadic, tetradic, and more. Users can customize the angle of separation for color calculations, offering flexibility in color manipulation and exploration of different color palettes.
 
-![🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node_color_theory.png "Generate Complimentary, Triadic and Tetradic color sets")
+![🛞 COLOR THEORY](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/node/COLOR%20THEORY/COLOR%20THEORY.png "Apply various color harmony schemes to an input image using the Color Theory Node, generating multiple color variants based on the selected scheme. ")
 
 # ✂️ CROP
 Clip away sections of an image and back-fill the matte
