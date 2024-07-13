@@ -49,8 +49,8 @@ Routes the input data from the optional input ports to the output port, preservi
 # 💾 SAVE OUTPUT
 Save the output image along with its metadata to the specified path. Supports saving additional user metadata and prompt information.
 
-![💾 SAVE OUTPUT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/save%20output/save%20output.png "Save the output image along with its metadata to the specified path.")
+![💾 SAVE OUTPUT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SAVE%20OUTPUT/SAVE%20OUTPUT.png "Save the output image along with its metadata to the specified path.")
 <img style="display: block; width: 256px;"
-  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/save%20output/save%20output-simple.png"
+  src="https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SAVE%20OUTPUT/SAVE%20OUTPUT.png-simple.png"
   alt="Save the output image along with its metadata to the specified path." />
 
