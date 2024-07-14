@@ -10,7 +10,7 @@ Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate image
 
 ![GLSL](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/GLSL/GLSL.png "Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate images or apply effects.")
 
-# ✨ SHAPE GENERATOR 
+# ✨ SHAPE GEN
 Create n-sided polygons. These shapes can be customized by adjusting parameters such as size, color, position, rotation angle, and edge blur. The node provides options to specify the shape type, the number of sides for polygons, the RGBA color value for the main shape, and the RGBA color value for the background. Additionally, you can control the width and height of the output images, the position offset, and the amount of edge blur applied to the shapes.
 
 ![SHAPE GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SHAPE%20GEN/SHAPE%20GEN.png "Create n-sided polygons.")
@@ -25,7 +25,7 @@ Simulates depth perception in images by generating stereoscopic views. It accept
 
 ![STEREOSCOPIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC.png "Simulates depth perception in images by generating stereoscopic views.")
 
-# 📝 TEXT GENERATOR
+# 📝 TEXT GEN
 Generates images containing text based on parameters such as font, size, alignment, color, and position. Users can input custom text messages, select fonts from a list of available options, adjust font size, and specify the alignment and justification of the text. Additionally, the node provides options for auto-sizing text to fit within specified dimensions, controlling letter-by-letter rendering, and applying edge effects such as clipping and inversion.
 
 ![TEXT GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN.png "Generates images containing text based on parameters such as font, size, alignment, color, and position.")
