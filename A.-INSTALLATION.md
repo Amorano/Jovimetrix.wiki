@@ -16,18 +16,6 @@ If you are using a <code>virtual environment</code> (<code><i>venv</i></code>), 
 pip install -r requirements.txt
 ```
 
-# EXAMPLES
-
-## WORKFLOW EXAMPLES
-
-TBD
-
-## VIDEO TUTORIALS
-
-[![YouTube](./res/wiki/YouTube.svg)](https://www.youtube.com/channel/UCseaPIn-a2ji3LzVmnEF0Xw)
-
-<!---------------------------------------------------------------------------->
-
 # COMMUNITY
 
 Everything here is made because I wanted to make it.
