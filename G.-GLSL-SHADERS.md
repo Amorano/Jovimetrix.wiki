@@ -9,9 +9,7 @@ The benefit of the dynamic nodes are the reduced footprint of the node itself. S
 ![`GLSL (JOV) 🍩` vs `Dynamic Node`](res/wiki/glsl_custom.png)
 <p align="center">example of `GLSL (JOV) 🍩` footprint vs `Dynamic Node` footprint</p>
 
-# DYNAMIC SHADERS
-
-## CORE
+# CORE
 
 All shaders have two parts: the vertex shader (.vert) and the fragment shader (.frag).
 
@@ -27,7 +25,7 @@ There are several other shaders included and when they are used in ComfyUI they 
 
 These shader examples can be used to help jump-start custom shader work.
 
-## VERTEX SHADER
+# VERTEX SHADER
 
 ```
 #version 330 core
@@ -43,7 +41,7 @@ void main()
 
 The default vertex shader is simply a quad with the UV mapped from 0..1.
 
-## CUSTOM SHADERS
+# CUSTOM SHADERS
 
 You are able to add your own shaders such that they compile into nodes at ComfyUI load time. Custom shaders that are local to your machine will have a 🧙🏽‍♀️ wizard icon at the end of their name. The default location for local shaders is to search a folder in the root of Jovimetrix:
 
@@ -64,7 +62,7 @@ uniform int     iFrame;
 #define texture2D texture
 ```
 
-All the shaders first have a header file that contains some pre-set variables for shader program usage. These are mostly mirrored from ShaderToy variables, with a few changes:
+All shaders will have a header file, with pre-set variables for shader program usage, injected at the top. These are "mostly" mirrored from Shadertoy variables, with a few changes:
 
 NAME | TYPE | USAGE
 ---|---|---
