@@ -1,6 +1,3 @@
-
-# [NODE REFERENCE](https://github.com/Amorano/Jovimetrix/wiki)
-
 [CREATE](https://github.com/Amorano/Jovimetrix/wiki/CREATE#create) | &nbsp;
 ---|---
 [CONSTANT 🟪](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-constant)|Create a single RGBA block of color. Useful for masks, overlays and general filtering.
