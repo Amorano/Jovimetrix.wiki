@@ -125,17 +125,45 @@ Define a range and apply it to an image for segmentation and feature extraction.
 Apply various geometric transformations to images, including translation, rotation, scaling, mirroring, tiling and perspective projection. It offers extensive control over image manipulation to achieve desired visual effects.
 
 ![🌱 TRANSFORM](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TRANSFORM/TRANSFORM.png "Apply various geometric transformations to images, including translation, rotation, scaling, mirroring, tiling and perspective projection.")
+
 # CREATE
 
-| Node | Description |
-|------|-------------|
-| [🟪 CONSTANT](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-constant) | Create a single RGBA block of color. Useful for masks, overlays, and general filtering. |
-| [🍩 GLSL](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl) | GLSL Shader support. |
-| [✨SHAPE GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-shape-generator) | Generate polyhedrons for masking or texture work. |
-| [📻 STEREOGRAM](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-stereogram) | Generates false perception 3D images from 2D input aka magic eye stereograms. |
-| [🕶️ STEREOSCOPIC](https://github.com/Amorano/Jovimetrix/wiki/CREATE#%EF%B8%8F-stereoscopic) | Simulates depth perception in images. |
-| [📝 TEXT GENERATOR](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-text-generator) | Uses any system font with auto-fit or manual placement. |
-| [🎶 WAVE GRAPH](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-wave-graph) | Visualizes audio waveforms as bars. |
+These nodes enable the creation of diverse shapes, images, and masks with customizable parameters. They offer precise control over dimensions, colors, and effects. This ensures flexibility and accuracy in your image processing workflows.
+
+## 🟪 CONSTANT
+Generate a constant image or mask of a specified size and color. It can be used to create solid color backgrounds or matte images for compositing with other visual elements. The node allows you to define the desired width and height of the output and specify the RGBA color value for the constant output. Additionally, you can input an optional image to use as a matte with the selected color.
+
+![CONSTANT](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/CONSTANT/CONSTANT.png "Generate a constant image or mask of a specified size and color.")
+
+## 🍩 GLSL
+Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate images or apply effects. GLSL is a high-level shading language used for graphics programming, particularly in the context of rendering images or animations. This node allows for real-time rendering of shader effects, providing flexibility and creative control over image processing pipelines. It takes advantage of GPU acceleration for efficient computation, enabling the rapid generation of complex visual effects.
+
+![GLSL](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/GLSL/GLSL.png "Execute custom GLSL (OpenGL Shading Language) fragment shaders to generate images or apply effects.")
+
+## ✨ SHAPE GEN
+Create n-sided polygons. These shapes can be customized by adjusting parameters such as size, color, position, rotation angle, and edge blur. The node provides options to specify the shape type, the number of sides for polygons, the RGBA color value for the main shape, and the RGBA color value for the background. Additionally, you can control the width and height of the output images, the position offset, and the amount of edge blur applied to the shapes.
+
+![SHAPE GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/SHAPE%20GEN/SHAPE%20GEN.png "Create n-sided polygons.")
+
+## 📻 STEREOGRAM
+Generates false perception 3D images from 2D input. Set tile divisions, noise, gamma, and shift parameters to control the stereogram's appearance.
+
+![STEREOGRAM](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOGRAM/STEREOGRAM.png "Generates false perception 3D images from 2D input.")
+
+## 🕶️ STEREOSCOPIC
+Simulates depth perception in images by generating stereoscopic views. It accepts an optional input image for color matte. Adjust baseline and focal length for customized depth effects.
+
+![STEREOSCOPIC](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/STEREOSCOPIC/STEREOSCOPIC.png "Simulates depth perception in images by generating stereoscopic views.")
+
+## 📝 TEXT GEN
+Generates images containing text based on parameters such as font, size, alignment, color, and position. Users can input custom text messages, select fonts from a list of available options, adjust font size, and specify the alignment and justification of the text. Additionally, the node provides options for auto-sizing text to fit within specified dimensions, controlling letter-by-letter rendering, and applying edge effects such as clipping and inversion.
+
+![TEXT GEN](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/TEXT%20GEN/TEXT%20GEN.png "Generates images containing text based on parameters such as font, size, alignment, color, and position.")
+
+## 🎶 WAVE GRAPH
+Visualizes audio waveforms as bars. Adjust parameters like the number of bars, bar thickness, and colors.
+
+![WAVE GRAPH](https://github.com/Amorano/Jovimetrix-examples/blob/master/node/WAVE%20GRAPH/WAVE%20GRAPH.png "The Wave Graph node visualizes audio waveforms as bars.")
 
 # DEVICE
 
