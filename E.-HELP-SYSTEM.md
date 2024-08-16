@@ -1,5 +1,7 @@
 The main help system is made possible by [Mel Massadian](https://github.com/melMass). It is located on the top right of each node (?). This will present a window which is loaded from the [main help repository for Jovimetrix](https://github.com/Amorano/Jovimetrix-examples/)
 
+# LOCAL BUILD
+
 You can build all the help locally by loading Comfy and surfing to the local URL:
 
 `http://127.0.0.1:8188/jovimetrix/doc`
