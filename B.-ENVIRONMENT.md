@@ -1,5 +1,3 @@
-# VARIABLES
-
 There are a number of environment variables that can be used to affect how `Jovimetrix` itself functions within the ComfyUI environment:
 
 CONTROL | VARIABLE(S)
