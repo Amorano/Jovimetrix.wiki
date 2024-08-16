@@ -11,20 +11,6 @@
 
 <!---------------------------------------------------------------------------->
 
-# QUICK REFERENCE
-
-* [INSTALLATION](#installation)
-* * [ENVIRONMENT](#environment-variables)
-* [GLSL SHADERS](#glsl-shaders)
-* * [CUSTOM SHADERS](#custom-shaders)
-* [WORKFLOWS](#workflow-examples)
-* [YT VIDEOS](#video-tutorials)
-* [NODE REFERENCE](#node-reference)
-* [COMMUNITY](#community)
-* [ACKNOWLEDGEMENTS](#acknowledgements)
-
-<!---------------------------------------------------------------------------->
-
 # INSTALLATION
 
 ## COMFYUI MANAGER
