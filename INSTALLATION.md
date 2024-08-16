@@ -11,13 +11,11 @@
 
 <!---------------------------------------------------------------------------->
 
-# INSTALLATION
-
-## COMFYUI MANAGER
+# COMFYUI MANAGER
 
 If you have [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager) installed, simply search for Jovimetrix and install from the manager's database.
 
-## MANUAL INSTALL
+# MANUAL INSTALL
 Clone the repository into your ComfyUI custom_nodes directory. You can clone the repository with the command:
 ```
 git clone https://github.com/Amorano/Jovimetrix.git
@@ -31,7 +29,7 @@ If you are using a <code>virtual environment</code> (<code><i>venv</i></code>), 
 pip install -r requirements.txt
 ```
 
-## ENVIRONMENT VARIABLES
+# ENVIRONMENT VARIABLES
 
 There are a number of environment variables that can be used to affect how `Jovimetrix` itself functions within the ComfyUI environment:
 
@@ -45,7 +43,7 @@ CONTROL | VARIABLE(S)
 [GIFSKI EXPORT](#gifski-export) | JOV_GIFSKI
 [SPOUT](#spout) | JOV_SPOUT
 
-### LOGGER
+## LOGGER
 
 The logger can be controlled via the JOV_LOG_LEVEL variable. It can be set to one of the following, by name or value:
 
@@ -61,19 +59,19 @@ The default is WARNING (30); i.e.:
 
 `SET JOV_LOG_LEVEL=WARNING`
 
-### IGNORE NODES
+## IGNORE NODES
 
 Because there are a number of nodes that have overlapping functionality with other node packages, I have provided a mechanism to ignore loading of specific nodes.
 
 If you create a file called `ignore.txt` inside the Jovimetrix root folder \(`.../ComfyUI/custom_nodes/Jovimetrix`\), it will skip loading any nodes included.
 
-#### CUSTOM IGNORE FILE
+### CUSTOM IGNORE FILE
 
 If the `JOV_IGNORE_NODE` environment variable points to a valid text file, it will parse the file rows for `<Node Class>` names and attempt to skip loading those specific node class(es) at initialization.
 
 This should be reflected in your ComfyUI log. Verify with the log any nodes ignored this way.
 
-#### USAGE
+### USAGE
 
 Each entry should be on a separate line using the full node class name (the default name of the node). For example, in ignore.txt:
 
@@ -83,8 +81,7 @@ Will ignore the Constant node for use in ComfyUI.
 
 This will *NOT* prevent the module from loading the imports, but this can help reduce your visual space while working within ComfyUI if you do not require looking at an additional 60+ nodes.
 
-
-### SYSTEM DEVICE SCAN
+## SYSTEM DEVICE SCAN
 
 Allows the system to auto-scan for any devices, so that it can populate the device list in the Stream Reader Node.
 
@@ -94,7 +91,7 @@ If you wish to engage the auto-scan on ComfyUI start-up, set the JOV_SCAN_DEVICE
 
 `SET JOV_SCAN_DEVICES=1`
 
-### HELP SYSTEM
+## HELP SYSTEM
 
 The main help system is made possible by [Mel Massadian](https://github.com/melMass). It is located on the top right of each node (?). This will present a window which is loaded from the [main help repository for Jovimetrix](https://github.com/Amorano/Jovimetrix-examples/)
 
@@ -113,7 +110,7 @@ You can also use the token: {name} in the path and it will be replaced with the 
 
 `SET JOV_DOC=C:/dev/jvx/help/{name}`
 
-### GIFSKI EXPORT
+## GIFSKI EXPORT
 
 If you have [GIFSKI](https://gif.ski/) installed you can enable the option for the Export Node to use GIFSKI when outputting frames.
 
@@ -123,7 +120,7 @@ You will need to add an environment var so it knows you have it installed and wh
 
 Once set the GIFSKI option should appear in the Export Node drop down list of output target formats.
 
-### SPOUT
+## SPOUT
 (WINDOWS ONLY)
 
 If you are on Linux or Mac, `Spout` will not be installed from the requirements.txt.
@@ -136,8 +133,6 @@ If you are on Mac or Linux, this will only amount to a message at startup about 
 If you want to fully turn off the initial startup attempt to import Spout, you can use the environment variable:
 
 `SET JOV_SPOUT=0`
-
-
 
 # [NODE REFERENCE](https://github.com/Amorano/Jovimetrix/wiki)
 
