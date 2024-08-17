@@ -1,14 +1,4 @@
-There are a number of environment variables that can be used to affect how `Jovimetrix` itself functions within the ComfyUI environment:
-
-CONTROL | VARIABLE(S)
----|---
-[LOGGER](#logger) | JOV_LOG_LEVEL
-[IGNORING NODES](#ignore-nodes) | JOV_IGNORE_NODE
-[DEVICE SCANNER](#device-scan) | JOV_SCAN_DEVICES
-[HELP SYSTEM](#help-system) | JOV_DOC
-[GLSL SHADERS](#glsl-shaders) | JOV_GLSL
-[GIFSKI EXPORT](#gifski-export) | JOV_GIFSKI
-[SPOUT](#spout) | JOV_SPOUT
+There are a number of environment variables that can be used to affect how `Jovimetrix` itself functions within the ComfyUI environment.
 
 # LOGGER
 
@@ -25,6 +15,30 @@ The logger can be controlled via the JOV_LOG_LEVEL variable. It can be set to on
 The default is WARNING (30); i.e.:
 
 `SET JOV_LOG_LEVEL=WARNING`
+
+# IGNORING NODES
+
+Because there are a number of nodes that have overlapping functionality with other node packages, I have provided a mechanism to ignore loading of specific nodes.
+
+If you create a file called `ignore.txt` inside the Jovimetrix root folder \(`.../ComfyUI/custom_nodes/Jovimetrix`\), it will skip loading any nodes included.
+
+## CUSTOM IGNORE FILE
+
+If the `JOV_IGNORE_NODE` environment variable points to a valid text file, it will parse the file rows for `<Node Class>` names and attempt to skip loading those specific node class(es) at initialization.
+
+This should be reflected in your ComfyUI log. Verify with the log any nodes ignored this way.
+
+## USAGE
+
+`SET JOV_IGNORE_NODE=ignore.txt`
+
+Each entry should be on a separate line using the full node class name (the default name of the node). For example, in ignore.txt:
+
+`CONSTANT (JOV) 🟪`
+
+Will ignore the Constant node for use in ComfyUI.
+
+This will *NOT* prevent the module from loading the imports, but this can help reduce your visual space while working within ComfyUI if you do not require looking at an additional 60+ nodes.
 
 # SYSTEM DEVICE SCAN
 
