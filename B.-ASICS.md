@@ -50,6 +50,16 @@ If you wish to engage the auto-scan on ComfyUI start-up, set the JOV_SCAN_DEVICE
 
 `SET JOV_SCAN_DEVICES=1`
 
+# CUSTOM SHADERS
+
+You are able to add your own shaders such that they compile into nodes at ComfyUI load time. Custom shaders that are local to your machine will have a 🧙🏽‍♀️ wizard icon at the end of their name. The default location for local shaders is to search a folder in the root of Jovimetrix:
+
+<ComfyUI>/custom_nodes/Jovimetrix/glsl
+
+If you want to change the search location, you can set the environment variable:
+
+SET JOV_GLSL=<location to glsl shader files>
+
 # GIFSKI EXPORT
 
 If you have [GIFSKI](https://gif.ski/) installed you can enable the option for the Export Node to use GIFSKI when outputting frames.
