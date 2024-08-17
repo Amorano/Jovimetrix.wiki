@@ -6,8 +6,12 @@ The secondary way is via the `Dynamic GLSL` system. This will search a filepath 
 
 The benefit of the dynamic nodes are the reduced footprint of the node itself. Since the Dynamic nodes load their scripts statically, the node only contains the inputs and widgets for that specific script.
 
-![`GLSL (JOV) 🍩` vs `Dynamic Node`](res/wiki/glsl_custom.png)
-<p align="center">example of `GLSL (JOV) 🍩` footprint vs `Dynamic Node` footprint</p>
+<div align="center">
+
+![`GLSL (JOV) 🍩` vs `Dynamic Node`](https://github.com/Amorano/Jovimetrix/blob/main/res/wiki/glsl_custom.png)
+example of `GLSL (JOV) 🍩` footprint vs `Dynamic Node` footprint
+
+</div>
 
 # CORE
 
