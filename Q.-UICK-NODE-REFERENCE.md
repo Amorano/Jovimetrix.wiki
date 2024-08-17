@@ -1,8 +1,8 @@
 [CREATE](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#CREATE) | &nbsp;
 ---|---
 [CONSTANT 🟪](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-constant)|Create a single RGBA block of color. Useful for masks, overlays and general filtering.
-[SHAPE GEN ✨](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-shape-generator)|Generate polyhedra for masking or texture work.
-[TEXT GEN 📝](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-text-generator)|Uses any system font with auto-fit or manual placement.
+[SHAPE GEN ✨](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-shape-gen)|Generate polyhedra for masking or texture work.
+[TEXT GEN 📝](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-text-gen)|Uses any system font with auto-fit or manual placement.
 [STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-stereogram)|Make a magic eye stereograms.
 [STEREOSCOPIC 🕶️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-stereoscopic)|Simulate depth perception in images by generating stereoscopic views.
 [GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl)|GLSL Shader support
