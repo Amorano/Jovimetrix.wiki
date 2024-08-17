@@ -45,26 +45,29 @@ void main()
 
 The default vertex shader is simply a quad with the UV mapped from 0..1.
 
-# CUSTOM SHADERS
+# FRAGMENT SHADER
 
-You are able to add your own shaders such that they compile into nodes at ComfyUI load time. Custom shaders that are local to your machine will have a 🧙🏽‍♀️ wizard icon at the end of their name. The default location for local shaders is to search a folder in the root of Jovimetrix:
-
-`<ComfyUI>/custom_nodes/Jovimetrix/glsl`
-
-If you want to change the search location, you can set the environment variable:
-
-`SET JOV_GLSL=<location to glsl shader files>`
-
-## HEADER
 
 ```
+#version 440
+
+precision highp float;
+
+// system globals
 uniform vec3    iResolution;
 uniform float   iTime;
 uniform float   iFrameRate;
 uniform int     iFrame;
 
+// old deprecated functions
 #define texture2D texture
+
+// useful constants
+#define M_EPSILON 1.0e-10
+#define M_PI 3.1415926535897932384626433832795
+#define M_TAU (2.0 * M_PI)
 ```
+
 
 All shaders will have a header file, with pre-set variables for shader program usage, injected at the top. These are "mostly" mirrored from Shadertoy variables, with a few changes:
 
