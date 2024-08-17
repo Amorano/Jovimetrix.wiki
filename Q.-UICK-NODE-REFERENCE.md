@@ -4,9 +4,9 @@
 [SHAPE GEN ✨](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-shape-gen)|Generate polyhedra for masking or texture work.
 [TEXT GEN 📝](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-text-gen)|Uses any system font with auto-fit or manual placement.
 [STEREOGRAM 📻](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-stereogram)|Make a magic eye stereograms.
-[STEREOSCOPIC 🕶️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-stereoscopic)|Simulate depth perception in images by generating stereoscopic views.
-[GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/CREATE#-glsl)|GLSL Shader support
-[GRAPH WAVE▶ ılıılı](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-graph-wave)|Import and display audio linear waveform data.
+[STEREOSCOPIC 🕶️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-stereoscopic)|Simulate depth perception in images by generating stereoscopic views.
+[GLSL 🍩](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-glsl)|GLSL Shader support
+[WAVE GRAPH▶ ılıılı](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-wave-graph)|Import and display audio linear waveform data.
 <img width=225/>|<img width=800/>
 
 [COMPOSE](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#COMPOSE) | &nbsp;
