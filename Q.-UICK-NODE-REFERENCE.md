@@ -11,14 +11,14 @@
 
 [COMPOSE](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#COMPOSE) | &nbsp;
 ---|---
-[ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-adjust)|Blur, Sharpen, Emboss, Levels, HSV, Edge detection.
-[BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-blend)|Applies selected operation to 2 inputs with optional mask using a linear blend (alpha)
+[ADJUST 🕸️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-adjust)|Blur, Sharpen, Emboss, Levels, HSV, Edge detection.
+[BLEND ⚗️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-blend)|Applies selected operation to 2 inputs with optional mask using a linear blend (alpha)
 [COLOR BLIND 👁‍🗨](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-color-blind)|Simulate color blindness effects on images.
 [COLOR MATCH 💞](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-color-match)|Project the colors of one image  onto another or use a pre-defined color target.
 [COLOR THEORY 🛞](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-color-theory)|Generate Complimentary, Triadic and Tetradic color sets
-[CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-crop)|Clip away sections of an image and backfill with optional color matte
+[CROP ✂️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-crop)|Clip away sections of an image and backfill with optional color matte
 [FILTER MASK 🤿](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-filter-mask)|Create masks based on specific color ranges within an image.
-[FLATTEN ⬇️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-flatten)|Combine multiple input images into a single image by summing their pixel values
+[FLATTEN ⬇️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-flatten)|Combine multiple input images into a single image by summing their pixel values
 [PIXEL MERGE 🫂](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-pixel-merge)|Combine 3 or 4 inputs into a single image
 [PIXEL SPLIT 💔](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-pixel-split)|Splits images into constituent R, G and B and A channels
 [PIXEL SWAP 🔃](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-pixel-swap)|Swap pixel values between two input images based on specified channel swizzle operations
@@ -41,7 +41,7 @@
 
 [DEVICE](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#DEVICE) | &nbsp;
 ---|---
-[MIDI FILTER ✳️](https://github.com/Amorano/Jovimetrix/wiki/DEVICEZ.-REFERENCEEF%B8%8F-midi-filter)|Filter MIDI messages by channel, message type or value.
+[MIDI FILTER ✳️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-midi-filter)|Filter MIDI messages by channel, message type or value.
 [MIDI FILTER EZ ❇️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-midi-filter-ez)|Filter MIDI messages by channel, message type or value.
 [MIDI MESSAGE 🎛️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-midi-message)|Expands a MIDI message into its values.
 [MIDI READER 🎹](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-midi-reader)|Capture MIDI devices and pass the data into Comfy.
@@ -49,7 +49,7 @@
 [STREAM WRITER 🎞️](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#%EF%B8%8F-stream-writer)|Broadcast ComfyUI Node outputs to custom webserver endpoint.
 <img width=225/>|<img width=800/>
 
-[UTILITY](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#UTILITY) | &nbsp;
+[UTILITY](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#utility) | &nbsp;
 ---|---
 [AKASHIC 📓](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-akashic)|Display the top level attributes of an output
 [EXPORT 📽](https://github.com/Amorano/Jovimetrix/wiki/Z.-REFERENCE#-export)|Take your frames out static or animated (GIF)
