@@ -50,6 +50,21 @@ If you wish to engage the auto-scan on ComfyUI start-up, set the JOV_SCAN_DEVICE
 
 `SET JOV_SCAN_DEVICES=1`
 
+## MacOSX
+
+On macOS, you need to ensure that your Python or application has permission to access the camera. Go to System Preferences → Security & Privacy → Camera and check whether your application has the necessary permissions.
+
+## LINUX
+
+On Linux, ensure your user has permission to access /dev/video0. You can add yourself to the video group:
+
+`
+bash
+sudo usermod -aG video $USER
+`
+
+Restart your session for changes to take effect.
+
 # CUSTOM SHADERS
 
 You are able to add your own shaders such that they compile into nodes at ComfyUI load time. Custom shaders that are local to your machine will have a 🧙🏽‍♀️ wizard icon at the end of their name. The default location for local shaders is to search a folder in the root of Jovimetrix:
