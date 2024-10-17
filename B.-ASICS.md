@@ -69,7 +69,7 @@ Restart your session for changes to take effect.
 
 By default the system will try to detect and use the most appropriate back-end for capture; however, you can also set the system to force `FFMPEG` to capture frames.
 
-`SET JOV_USE_FFMEPG=true`
+`SET JOV_USE_FFMPEG=true`
 
 # CUSTOM SHADERS
 
