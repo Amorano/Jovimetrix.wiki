@@ -109,7 +109,25 @@ If you want to fully turn off the initial startup attempt to import Spout, you c
 
 `SET JOV_SPOUT=0`
 
+# COLORIZATION PANEL
+
+You can colorize nodes via their `title` or `body`. This can be done to the node's `category` as well, so you can quickly color groups of nodes.
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/8de9561a-b231-4a49-a63a-4fd5fdba64d9" alt="node color panel" width="512"/>
+</div>
+
 # HELP SYSTEM
+
+The built-in help system will dynamically parse any nodes found at the ComfyUI API endpoint:
+
+`<comfyui_web_root>/object_info`
+
+If those nodes have descriptions written in HTML or Markdown, they will be converted into HTML for presentation in the panel.
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/075f6f9b-b27b-4a6f-84da-a6db486446ff" alt="Clicking Nodes for Help" width="512"/>
+</div>
 
 The main help system is made possible by [Mel Massadian](https://github.com/melMass). It is located on the top right of each node (?). This will present a window which is loaded from the [main help repository for Jovimetrix](https://github.com/Amorano/Jovimetrix-examples/)
 
