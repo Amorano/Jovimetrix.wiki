@@ -44,7 +44,7 @@ This will *NOT* prevent the module from loading the imports, but this can help r
 
 Allows the system to auto-scan for any devices, so that it can populate the device list in the Stream Reader Node.
 
-The [STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) is able to load media from local media, web media dna also system devices such as (virtual) web cameras and monitors. By default, the scan for web cameras is off.
+The [STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) is able to load media from local media, web media dna also system devices such as (virtual) web cameras and monitors. By default, the scan for web cameras is on.
 
 If you wish to force engage the auto-scan on ComfyUI start-up, set the JOV_SCAN_DEVICES variable to 1 or True (the default state):
 
