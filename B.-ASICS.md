@@ -30,7 +30,13 @@ This should be reflected in your ComfyUI log. Verify with the log any nodes igno
 
 ## USAGE
 
+WINDOWS: 
+
 `SET JOV_IGNORE_NODE=ignore.txt`
+
+MACOS/LINUX: 
+
+`export JOV_IGNORE_NODE=ignore.txt`
 
 Each entry should be on a separate line using the full node class name (the default name of the node). For example, in ignore.txt:
 
@@ -42,17 +48,29 @@ This will *NOT* prevent the module from loading the imports, but this can help r
 
 # SYSTEM DEVICE SCAN
 
-Allows the system to auto-scan for any devices, so that it can populate the device list in the Stream Reader Node.
+You can allows the system to auto-scan for any devices, so that it can populate the device list in the Stream Reader Node.
 
-The [STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) is able to load media from local media, web media dna also system devices such as (virtual) web cameras and monitors. By default, the scan for web cameras is on.
+The [STREAM READER📺](https://github.com/Amorano/Jovimetrix/wiki/DEVICE#-stream-reader) is able to load media from local media, web media also system devices such as (virtual) web cameras and monitors. By default, the scan for web cameras is off.
 
 If you wish to force engage the auto-scan on ComfyUI start-up, set the JOV_SCAN_DEVICES variable to 1 or True (the default state):
 
+WINDOWS: 
+
 `SET JOV_SCAN_DEVICES=1`
 
-or turn if off via:
+MACOS/LINUX: 
+
+`export JOV_SCAN_DEVICES=1`
+
+or **turn if off** (this is the default):
+
+WINDOWS: 
 
 `SET JOV_SCAN_DEVICES=0`
+
+MACOS/LINUX: 
+
+`export JOV_SCAN_DEVICES=0`
 
 ## MacOSX
 
